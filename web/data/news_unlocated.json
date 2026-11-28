@@ -24,6 +24,30 @@
           "date": "20261125T044500Z"
         }
       ]
+    },
+    {
+      "device": "E-scooter",
+      "throttle_ambiguous": false,
+      "outcome": "Injury",
+      "age_band": "Unknown",
+      "city": null,
+      "state": null,
+      "location_precision": null,
+      "located": false,
+      "domain": "pilotonline.com",
+      "url": "https://www.pilotonline.com/2026/11/24/virginia-beach-plans-safety-push-new-events-for-spring-season-crowds/",
+      "seendate": "20261125T023000Z",
+      "confidence_tier": "single_source",
+      "corroborating_domains": [
+        "pilotonline.com"
+      ],
+      "sources": [
+        {
+          "domain": "pilotonline.com",
+          "url": "https://www.pilotonline.com/2026/11/24/virginia-beach-plans-safety-push-new-events-for-spring-season-crowds/",
+          "date": "20261125T023000Z"
+        }
+      ]
     }
   ]
 }
