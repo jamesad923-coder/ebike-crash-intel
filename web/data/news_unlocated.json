@@ -2,30 +2,6 @@
   "note": "Reports where no confident city/state could be extracted from the article (no AP-style dateline found). Not placed on the map; not assigned invented coordinates.",
   "reports": [
     {
-      "device": "E-bike",
-      "throttle_ambiguous": false,
-      "outcome": "Severe injury",
-      "age_band": "Unknown",
-      "city": null,
-      "state": null,
-      "location_precision": null,
-      "located": false,
-      "domain": "miragenews.com",
-      "url": "https://www.miragenews.com/e-bike-rider-critically-injured-in-eastgardens-1785188/",
-      "seendate": "20261129T183000Z",
-      "confidence_tier": "single_source",
-      "corroborating_domains": [
-        "miragenews.com"
-      ],
-      "sources": [
-        {
-          "domain": "miragenews.com",
-          "url": "https://www.miragenews.com/e-bike-rider-critically-injured-in-eastgardens-1785188/",
-          "date": "20261129T183000Z"
-        }
-      ]
-    },
-    {
       "device": "E-scooter",
       "throttle_ambiguous": false,
       "outcome": "Fatality",
