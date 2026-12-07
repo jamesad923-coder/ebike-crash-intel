@@ -27091,13 +27091,6 @@
     "measure_note": "Bluebikes monthly trip data (hubway-data S3 bucket -- Bluebikes was originally called Hubway). Same Lyft platform as Capital Bikeshare and Divvy; same rideable_type field distinguishing electric_bike from classic_bike per trip. Covers ONLY Bluebikes' own fleet -- says nothing about personally-owned e-bikes. Shown as citywide context, not blended into district crash counts.",
     "monthly": [
       {
-        "month": "202606",
-        "total_trips": 515776,
-        "electric_bike_trips": 135472,
-        "classic_bike_trips": 380304,
-        "electric_bike_share": 0.263
-      },
-      {
         "month": "202607",
         "total_trips": 530297,
         "electric_bike_trips": 140205,
@@ -27117,79 +27110,86 @@
         "electric_bike_trips": 230879,
         "classic_bike_trips": 340704,
         "electric_bike_share": 0.404
+      },
+      {
+        "month": "202611",
+        "total_trips": 420974,
+        "electric_bike_trips": 206361,
+        "classic_bike_trips": 214613,
+        "electric_bike_share": 0.49
       }
     ]
   },
   "ward_exposure": {
     "window": {
-      "start": "2026-06-01",
-      "end": "2026-10-31"
+      "start": "2026-07-01",
+      "end": "2026-11-30"
     },
-    "unmapped_trips": 888177,
+    "unmapped_trips": 857804,
     "measure_note": "NOT a true risk-per-rider rate -- same caveat as DC and Chicago. Numerator (crashes) includes ALL cyclists; denominator (Bluebikes trips) is Bluebikes' fleet only. Read as 'crash activity relative to Bluebikes activity', not 'risk per cyclist'.",
     "by_ward": [
       {
-        "ward": "District 4",
-        "crashes_in_window": 8,
-        "bluebikes_trips_in_window": 9129,
-        "bluebikes_ebike_trips_in_window": 6041,
-        "crashes_per_1000_bluebikes_trips": 0.88
+        "ward": "District 5",
+        "crashes_in_window": 4,
+        "bluebikes_trips_in_window": 5008,
+        "bluebikes_ebike_trips_in_window": 3163,
+        "crashes_per_1000_bluebikes_trips": 0.8
       },
       {
-        "ward": "District 5",
+        "ward": "District 4",
         "crashes_in_window": 5,
-        "bluebikes_trips_in_window": 5691,
-        "bluebikes_ebike_trips_in_window": 3434,
-        "crashes_per_1000_bluebikes_trips": 0.88
+        "bluebikes_trips_in_window": 8370,
+        "bluebikes_ebike_trips_in_window": 5754,
+        "crashes_per_1000_bluebikes_trips": 0.6
       },
       {
         "ward": "District 6",
-        "crashes_in_window": 18,
-        "bluebikes_trips_in_window": 42675,
-        "bluebikes_ebike_trips_in_window": 17647,
-        "crashes_per_1000_bluebikes_trips": 0.42
+        "crashes_in_window": 13,
+        "bluebikes_trips_in_window": 39949,
+        "bluebikes_ebike_trips_in_window": 18172,
+        "crashes_per_1000_bluebikes_trips": 0.33
       },
       {
         "ward": "District 3",
-        "crashes_in_window": 29,
-        "bluebikes_trips_in_window": 74186,
-        "bluebikes_ebike_trips_in_window": 28998,
-        "crashes_per_1000_bluebikes_trips": 0.39
+        "crashes_in_window": 22,
+        "bluebikes_trips_in_window": 69698,
+        "bluebikes_ebike_trips_in_window": 30660,
+        "crashes_per_1000_bluebikes_trips": 0.32
       },
       {
         "ward": "District 9",
-        "crashes_in_window": 22,
-        "bluebikes_trips_in_window": 125092,
-        "bluebikes_ebike_trips_in_window": 46995,
-        "crashes_per_1000_bluebikes_trips": 0.18
+        "crashes_in_window": 18,
+        "bluebikes_trips_in_window": 123492,
+        "bluebikes_ebike_trips_in_window": 52084,
+        "crashes_per_1000_bluebikes_trips": 0.15
       },
       {
         "ward": "District 7",
-        "crashes_in_window": 12,
-        "bluebikes_trips_in_window": 108527,
-        "bluebikes_ebike_trips_in_window": 35028,
-        "crashes_per_1000_bluebikes_trips": 0.11
-      },
-      {
-        "ward": "District 1",
-        "crashes_in_window": 17,
-        "bluebikes_trips_in_window": 211133,
-        "bluebikes_ebike_trips_in_window": 74266,
-        "crashes_per_1000_bluebikes_trips": 0.08
+        "crashes_in_window": 11,
+        "bluebikes_trips_in_window": 109909,
+        "bluebikes_ebike_trips_in_window": 41985,
+        "crashes_per_1000_bluebikes_trips": 0.1
       },
       {
         "ward": "District 2",
-        "crashes_in_window": 25,
-        "bluebikes_trips_in_window": 313843,
-        "bluebikes_ebike_trips_in_window": 112516,
-        "crashes_per_1000_bluebikes_trips": 0.08
+        "crashes_in_window": 20,
+        "bluebikes_trips_in_window": 291255,
+        "bluebikes_ebike_trips_in_window": 119354,
+        "crashes_per_1000_bluebikes_trips": 0.07
+      },
+      {
+        "ward": "District 1",
+        "crashes_in_window": 10,
+        "bluebikes_trips_in_window": 190761,
+        "bluebikes_ebike_trips_in_window": 76849,
+        "crashes_per_1000_bluebikes_trips": 0.05
       },
       {
         "ward": "District 8",
-        "crashes_in_window": 27,
-        "bluebikes_trips_in_window": 421866,
-        "bluebikes_ebike_trips_in_window": 132671,
-        "crashes_per_1000_bluebikes_trips": 0.06
+        "crashes_in_window": 21,
+        "bluebikes_trips_in_window": 409271,
+        "bluebikes_ebike_trips_in_window": 151754,
+        "crashes_per_1000_bluebikes_trips": 0.05
       }
     ]
   }
