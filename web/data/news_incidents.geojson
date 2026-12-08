@@ -7,5 +7,37 @@
     "url": "https://www.gdeltproject.org/",
     "limitations": "UNVERIFIED beyond automated cross-source checks. Each report is either 'corroborated' (2+ independent outlets, same city/outcome, within 3 days) or 'single_source' (one outlet only) -- shown explicitly. Extracted automatically from article text via keyword/dateline matching, not human-reviewed. Early news reports can be wrong about cause or severity. Never shows a name or exact age -- city, age BAND, device, and outcome only. Always check the linked source(s) before treating any single report as fact."
   },
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.4951405,
+          29.4246002
+        ]
+      },
+      "properties": {
+        "city": "San Antonio",
+        "state": "TX",
+        "location_precision": "city_state_mention",
+        "device": "E-scooter",
+        "outcome": "Fatality",
+        "throttle_ambiguous": false,
+        "age_band": "13-17 (teen)",
+        "confidence_tier": "single_source",
+        "corroborating_domains": [
+          "kens5.com"
+        ],
+        "sources": [
+          {
+            "domain": "kens5.com",
+            "url": "https://www.kens5.com/article/news/crime/bcso-seeking-information-man-accused-deadly-hit-run-15-year-old-electric-scooter-mary-krupp-wt-montgomery-carlos-campos-cano/273-5d7dcc46-0abb-43be-9b3e-90269e2e2153",
+            "date": "20261204T033000Z"
+          }
+        ],
+        "date": "20261204T033000Z"
+      }
+    }
+  ]
 }
