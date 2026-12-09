@@ -2,6 +2,30 @@
   "note": "Reports where no confident city/state could be extracted from the article (no AP-style dateline found). Not placed on the map; not assigned invented coordinates.",
   "reports": [
     {
+      "device": "E-bike",
+      "throttle_ambiguous": false,
+      "outcome": "Fatality",
+      "age_band": "65+",
+      "city": null,
+      "state": null,
+      "location_precision": null,
+      "located": false,
+      "domain": "mynbc5.com",
+      "url": "https://www.mynbc5.com/article/shiloh-skalka-memorial-fund-support-local-causes/74645316",
+      "seendate": "20261209T063000Z",
+      "confidence_tier": "single_source",
+      "corroborating_domains": [
+        "mynbc5.com"
+      ],
+      "sources": [
+        {
+          "domain": "mynbc5.com",
+          "url": "https://www.mynbc5.com/article/shiloh-skalka-memorial-fund-support-local-causes/74645316",
+          "date": "20261209T063000Z"
+        }
+      ]
+    },
+    {
       "device": "E-scooter",
       "throttle_ambiguous": false,
       "outcome": "Fatality",
