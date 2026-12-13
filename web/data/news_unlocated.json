@@ -24,30 +24,6 @@
           "date": "20261209T063000Z"
         }
       ]
-    },
-    {
-      "device": "E-scooter",
-      "throttle_ambiguous": false,
-      "outcome": "Fatality",
-      "age_band": "0-12 (child)",
-      "city": null,
-      "state": null,
-      "location_precision": null,
-      "located": false,
-      "domain": "ksdk.com",
-      "url": "https://www.ksdk.com/article/traffic/boy-killed-pike-county-electric-scooter-crash/63-7a94aba8-3dba-4265-a336-be0ec0069858",
-      "seendate": "20261205T123000Z",
-      "confidence_tier": "single_source",
-      "corroborating_domains": [
-        "ksdk.com"
-      ],
-      "sources": [
-        {
-          "domain": "ksdk.com",
-          "url": "https://www.ksdk.com/article/traffic/boy-killed-pike-county-electric-scooter-crash/63-7a94aba8-3dba-4265-a336-be0ec0069858",
-          "date": "20261205T123000Z"
-        }
-      ]
     }
   ]
 }
