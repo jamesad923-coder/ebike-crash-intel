@@ -2,227 +2,227 @@
   "ward_summary": {
     "date_window": {
       "start": "2021-01-01",
-      "end": "2026-11-30"
+      "end": "2026-12-21"
     },
     "measure_note": "Bicyclist-involved crash COUNTS by Chicago ward, 2021-01-01 onward (Chicago's full data goes back to 2015; we used a window matching DC's in length, not because we separately confirmed Chicago's pre-2021 reporting consistency the way DC's was checked -- a deliberate consistency choice, not an equivalent claim). NOT exposure-adjusted on its own -- see ward_exposure for that. Chicago's crash data has no e-bike-specific flag either, same gap as every other source in this project. helmet_used/helmet_not_used and in_bike_lane are DIRECTLY police-reported fields -- more reliable than an estimate, but still subject to whatever the reporting officer observed and recorded at the scene. near_mapped_bike_lane is the SEPARATE OSM-proximity estimate also used for DC (within ~30m of a mapped cycleway) -- it can disagree with in_bike_lane (e.g. a real lane exists but isn't mapped on OSM yet, or the officer's 'in bike lane' call was about a lane too new/minor to be in OSM). Both are shown, not reconciled into one number.",
     "records_excluded_no_geo_or_ward": 134,
-    "total_records": 12933,
+    "total_records": 13052,
     "by_ward": [
       {
         "ward": "Ward 42",
-        "crashes": 868,
+        "crashes": 880,
         "fatal": 1,
-        "major_injury": 58,
-        "minor_injury": 526,
-        "helmet_used": 315,
-        "helmet_not_used": 553,
-        "in_bike_lane": 128,
-        "near_mapped_bike_lane": 427,
+        "major_injury": 59,
+        "minor_injury": 530,
+        "helmet_used": 320,
+        "helmet_not_used": 560,
+        "in_bike_lane": 130,
+        "near_mapped_bike_lane": 434,
         "minors_involved": 23
       },
       {
         "ward": "Ward 27",
-        "crashes": 858,
+        "crashes": 867,
         "fatal": 0,
-        "major_injury": 70,
-        "minor_injury": 536,
-        "helmet_used": 345,
-        "helmet_not_used": 513,
-        "in_bike_lane": 162,
-        "near_mapped_bike_lane": 468,
-        "minors_involved": 48
+        "major_injury": 71,
+        "minor_injury": 539,
+        "helmet_used": 346,
+        "helmet_not_used": 521,
+        "in_bike_lane": 163,
+        "near_mapped_bike_lane": 474,
+        "minors_involved": 49
       },
       {
         "ward": "Ward 32",
-        "crashes": 653,
+        "crashes": 659,
         "fatal": 1,
         "major_injury": 63,
-        "minor_injury": 418,
-        "helmet_used": 305,
-        "helmet_not_used": 348,
-        "in_bike_lane": 176,
-        "near_mapped_bike_lane": 437,
-        "minors_involved": 43
+        "minor_injury": 423,
+        "helmet_used": 308,
+        "helmet_not_used": 351,
+        "in_bike_lane": 177,
+        "near_mapped_bike_lane": 441,
+        "minors_involved": 44
       },
       {
         "ward": "Ward 1",
-        "crashes": 528,
+        "crashes": 538,
         "fatal": 0,
-        "major_injury": 46,
-        "minor_injury": 336,
-        "helmet_used": 255,
-        "helmet_not_used": 273,
-        "in_bike_lane": 184,
-        "near_mapped_bike_lane": 385,
-        "minors_involved": 31
+        "major_injury": 47,
+        "minor_injury": 341,
+        "helmet_used": 261,
+        "helmet_not_used": 277,
+        "in_bike_lane": 185,
+        "near_mapped_bike_lane": 393,
+        "minors_involved": 32
       },
       {
         "ward": "Ward 34",
-        "crashes": 514,
+        "crashes": 519,
         "fatal": 1,
         "major_injury": 21,
-        "minor_injury": 317,
-        "helmet_used": 188,
-        "helmet_not_used": 326,
-        "in_bike_lane": 97,
-        "near_mapped_bike_lane": 281,
-        "minors_involved": 16
+        "minor_injury": 320,
+        "helmet_used": 191,
+        "helmet_not_used": 328,
+        "in_bike_lane": 100,
+        "near_mapped_bike_lane": 286,
+        "minors_involved": 17
       },
       {
         "ward": "Ward 44",
-        "crashes": 466,
+        "crashes": 468,
         "fatal": 0,
         "major_injury": 40,
-        "minor_injury": 306,
+        "minor_injury": 307,
         "helmet_used": 196,
-        "helmet_not_used": 270,
+        "helmet_not_used": 272,
         "in_bike_lane": 77,
-        "near_mapped_bike_lane": 215,
+        "near_mapped_bike_lane": 216,
         "minors_involved": 13
       },
       {
         "ward": "Ward 28",
-        "crashes": 456,
+        "crashes": 458,
         "fatal": 2,
         "major_injury": 47,
-        "minor_injury": 310,
-        "helmet_used": 113,
+        "minor_injury": 311,
+        "helmet_used": 115,
         "helmet_not_used": 343,
         "in_bike_lane": 69,
-        "near_mapped_bike_lane": 309,
+        "near_mapped_bike_lane": 310,
         "minors_involved": 38
       },
       {
         "ward": "Ward 43",
-        "crashes": 454,
+        "crashes": 457,
         "fatal": 0,
         "major_injury": 30,
         "minor_injury": 299,
-        "helmet_used": 206,
-        "helmet_not_used": 248,
-        "in_bike_lane": 114,
-        "near_mapped_bike_lane": 261,
-        "minors_involved": 25
+        "helmet_used": 208,
+        "helmet_not_used": 249,
+        "in_bike_lane": 115,
+        "near_mapped_bike_lane": 263,
+        "minors_involved": 26
       },
       {
         "ward": "Ward 46",
-        "crashes": 436,
+        "crashes": 437,
         "fatal": 1,
         "major_injury": 23,
         "minor_injury": 294,
         "helmet_used": 206,
-        "helmet_not_used": 230,
+        "helmet_not_used": 231,
         "in_bike_lane": 69,
-        "near_mapped_bike_lane": 187,
+        "near_mapped_bike_lane": 188,
         "minors_involved": 15
       },
       {
         "ward": "Ward 47",
-        "crashes": 374,
+        "crashes": 379,
         "fatal": 1,
         "major_injury": 31,
-        "minor_injury": 237,
-        "helmet_used": 192,
-        "helmet_not_used": 182,
-        "in_bike_lane": 86,
-        "near_mapped_bike_lane": 232,
+        "minor_injury": 239,
+        "helmet_used": 194,
+        "helmet_not_used": 185,
+        "in_bike_lane": 87,
+        "near_mapped_bike_lane": 236,
         "minors_involved": 28
       },
       {
         "ward": "Ward 2",
-        "crashes": 352,
+        "crashes": 353,
         "fatal": 0,
         "major_injury": 22,
         "minor_injury": 227,
-        "helmet_used": 149,
+        "helmet_used": 150,
         "helmet_not_used": 203,
         "in_bike_lane": 64,
-        "near_mapped_bike_lane": 157,
+        "near_mapped_bike_lane": 158,
         "minors_involved": 10
       },
       {
         "ward": "Ward 26",
-        "crashes": 342,
+        "crashes": 347,
         "fatal": 0,
         "major_injury": 22,
-        "minor_injury": 230,
-        "helmet_used": 98,
-        "helmet_not_used": 244,
-        "in_bike_lane": 55,
-        "near_mapped_bike_lane": 181,
+        "minor_injury": 235,
+        "helmet_used": 99,
+        "helmet_not_used": 248,
+        "in_bike_lane": 57,
+        "near_mapped_bike_lane": 183,
         "minors_involved": 48
       },
       {
         "ward": "Ward 33",
-        "crashes": 337,
+        "crashes": 340,
         "fatal": 0,
         "major_injury": 16,
-        "minor_injury": 220,
-        "helmet_used": 120,
-        "helmet_not_used": 217,
-        "in_bike_lane": 73,
-        "near_mapped_bike_lane": 178,
+        "minor_injury": 221,
+        "helmet_used": 121,
+        "helmet_not_used": 219,
+        "in_bike_lane": 74,
+        "near_mapped_bike_lane": 180,
         "minors_involved": 49
       },
       {
         "ward": "Ward 48",
-        "crashes": 330,
+        "crashes": 331,
         "fatal": 0,
         "major_injury": 23,
-        "minor_injury": 205,
+        "minor_injury": 206,
         "helmet_used": 141,
-        "helmet_not_used": 189,
+        "helmet_not_used": 190,
         "in_bike_lane": 65,
         "near_mapped_bike_lane": 188,
         "minors_involved": 23
       },
       {
         "ward": "Ward 35",
-        "crashes": 324,
+        "crashes": 327,
         "fatal": 0,
-        "major_injury": 28,
-        "minor_injury": 204,
+        "major_injury": 29,
+        "minor_injury": 206,
         "helmet_used": 157,
-        "helmet_not_used": 167,
+        "helmet_not_used": 170,
         "in_bike_lane": 75,
-        "near_mapped_bike_lane": 227,
+        "near_mapped_bike_lane": 228,
         "minors_involved": 34
       },
       {
         "ward": "Ward 30",
-        "crashes": 318,
+        "crashes": 320,
         "fatal": 1,
         "major_injury": 20,
-        "minor_injury": 218,
+        "minor_injury": 220,
         "helmet_used": 86,
-        "helmet_not_used": 232,
-        "in_bike_lane": 27,
-        "near_mapped_bike_lane": 111,
+        "helmet_not_used": 234,
+        "in_bike_lane": 28,
+        "near_mapped_bike_lane": 113,
         "minors_involved": 110
       },
       {
         "ward": "Ward 36",
-        "crashes": 291,
+        "crashes": 295,
         "fatal": 0,
-        "major_injury": 34,
-        "minor_injury": 179,
-        "helmet_used": 83,
-        "helmet_not_used": 208,
+        "major_injury": 35,
+        "minor_injury": 181,
+        "helmet_used": 84,
+        "helmet_not_used": 211,
         "in_bike_lane": 40,
-        "near_mapped_bike_lane": 112,
-        "minors_involved": 66
+        "near_mapped_bike_lane": 113,
+        "minors_involved": 67
       },
       {
         "ward": "Ward 11",
-        "crashes": 285,
+        "crashes": 287,
         "fatal": 3,
-        "major_injury": 20,
-        "minor_injury": 184,
-        "helmet_used": 80,
-        "helmet_not_used": 205,
+        "major_injury": 21,
+        "minor_injury": 185,
+        "helmet_used": 81,
+        "helmet_not_used": 206,
         "in_bike_lane": 44,
-        "near_mapped_bike_lane": 139,
-        "minors_involved": 43
+        "near_mapped_bike_lane": 146,
+        "minors_involved": 44
       },
       {
         "ward": "Ward 25",
@@ -238,62 +238,62 @@
       },
       {
         "ward": "Ward 40",
-        "crashes": 262,
+        "crashes": 265,
         "fatal": 1,
         "major_injury": 21,
-        "minor_injury": 153,
-        "helmet_used": 90,
-        "helmet_not_used": 171,
+        "minor_injury": 156,
+        "helmet_used": 91,
+        "helmet_not_used": 173,
         "in_bike_lane": 22,
-        "near_mapped_bike_lane": 111,
+        "near_mapped_bike_lane": 113,
         "minors_involved": 42
       },
       {
+        "ward": "Ward 4",
+        "crashes": 230,
+        "fatal": 0,
+        "major_injury": 21,
+        "minor_injury": 146,
+        "helmet_used": 83,
+        "helmet_not_used": 147,
+        "in_bike_lane": 33,
+        "near_mapped_bike_lane": 99,
+        "minors_involved": 21
+      },
+      {
         "ward": "Ward 49",
-        "crashes": 228,
+        "crashes": 229,
         "fatal": 0,
         "major_injury": 22,
         "minor_injury": 146,
-        "helmet_used": 91,
+        "helmet_used": 92,
         "helmet_not_used": 137,
         "in_bike_lane": 12,
         "near_mapped_bike_lane": 39,
         "minors_involved": 29
       },
       {
-        "ward": "Ward 4",
-        "crashes": 226,
-        "fatal": 0,
-        "major_injury": 21,
-        "minor_injury": 143,
-        "helmet_used": 81,
-        "helmet_not_used": 145,
-        "in_bike_lane": 33,
-        "near_mapped_bike_lane": 99,
-        "minors_involved": 20
-      },
-      {
         "ward": "Ward 31",
-        "crashes": 220,
+        "crashes": 223,
         "fatal": 0,
         "major_injury": 20,
-        "minor_injury": 140,
+        "minor_injury": 142,
         "helmet_used": 33,
-        "helmet_not_used": 187,
+        "helmet_not_used": 190,
         "in_bike_lane": 16,
-        "near_mapped_bike_lane": 97,
+        "near_mapped_bike_lane": 99,
         "minors_involved": 67
       },
       {
         "ward": "Ward 39",
-        "crashes": 219,
+        "crashes": 220,
         "fatal": 1,
-        "major_injury": 23,
+        "major_injury": 24,
         "minor_injury": 140,
-        "helmet_used": 86,
+        "helmet_used": 87,
         "helmet_not_used": 133,
         "in_bike_lane": 40,
-        "near_mapped_bike_lane": 94,
+        "near_mapped_bike_lane": 95,
         "minors_involved": 35
       },
       {
@@ -310,12 +310,12 @@
       },
       {
         "ward": "Ward 12",
-        "crashes": 192,
+        "crashes": 195,
         "fatal": 0,
         "major_injury": 12,
-        "minor_injury": 130,
-        "helmet_used": 41,
-        "helmet_not_used": 151,
+        "minor_injury": 133,
+        "helmet_used": 42,
+        "helmet_not_used": 153,
         "in_bike_lane": 11,
         "near_mapped_bike_lane": 55,
         "minors_involved": 41
@@ -334,37 +334,37 @@
       },
       {
         "ward": "Ward 50",
-        "crashes": 182,
+        "crashes": 185,
         "fatal": 1,
         "major_injury": 22,
-        "minor_injury": 125,
+        "minor_injury": 127,
         "helmet_used": 53,
-        "helmet_not_used": 129,
+        "helmet_not_used": 132,
         "in_bike_lane": 6,
-        "near_mapped_bike_lane": 35,
-        "minors_involved": 50
+        "near_mapped_bike_lane": 36,
+        "minors_involved": 52
       },
       {
         "ward": "Ward 3",
-        "crashes": 182,
+        "crashes": 184,
         "fatal": 0,
         "major_injury": 14,
-        "minor_injury": 100,
-        "helmet_used": 65,
-        "helmet_not_used": 117,
+        "minor_injury": 101,
+        "helmet_used": 66,
+        "helmet_not_used": 118,
         "in_bike_lane": 20,
-        "near_mapped_bike_lane": 81,
+        "near_mapped_bike_lane": 83,
         "minors_involved": 9
       },
       {
         "ward": "Ward 14",
-        "crashes": 164,
+        "crashes": 167,
         "fatal": 0,
         "major_injury": 17,
-        "minor_injury": 110,
-        "helmet_used": 26,
-        "helmet_not_used": 138,
-        "in_bike_lane": 3,
+        "minor_injury": 113,
+        "helmet_used": 27,
+        "helmet_not_used": 140,
+        "in_bike_lane": 4,
         "near_mapped_bike_lane": 11,
         "minors_involved": 46
       },
@@ -382,39 +382,39 @@
       },
       {
         "ward": "Ward 5",
-        "crashes": 149,
+        "crashes": 152,
         "fatal": 0,
         "major_injury": 12,
-        "minor_injury": 87,
+        "minor_injury": 89,
         "helmet_used": 49,
-        "helmet_not_used": 100,
+        "helmet_not_used": 103,
         "in_bike_lane": 7,
-        "near_mapped_bike_lane": 43,
-        "minors_involved": 19
+        "near_mapped_bike_lane": 44,
+        "minors_involved": 20
       },
       {
         "ward": "Ward 6",
-        "crashes": 143,
+        "crashes": 145,
         "fatal": 0,
         "major_injury": 15,
-        "minor_injury": 91,
+        "minor_injury": 93,
         "helmet_used": 21,
-        "helmet_not_used": 122,
+        "helmet_not_used": 124,
         "in_bike_lane": 11,
-        "near_mapped_bike_lane": 62,
+        "near_mapped_bike_lane": 63,
         "minors_involved": 18
       },
       {
         "ward": "Ward 16",
-        "crashes": 142,
+        "crashes": 144,
         "fatal": 0,
         "major_injury": 13,
-        "minor_injury": 87,
+        "minor_injury": 88,
         "helmet_used": 16,
-        "helmet_not_used": 126,
+        "helmet_not_used": 128,
         "in_bike_lane": 5,
-        "near_mapped_bike_lane": 37,
-        "minors_involved": 23
+        "near_mapped_bike_lane": 38,
+        "minors_involved": 24
       },
       {
         "ward": "Ward 23",
@@ -442,39 +442,51 @@
       },
       {
         "ward": "Ward 15",
-        "crashes": 118,
+        "crashes": 120,
         "fatal": 1,
         "major_injury": 9,
-        "minor_injury": 83,
+        "minor_injury": 85,
         "helmet_used": 15,
-        "helmet_not_used": 103,
+        "helmet_not_used": 105,
         "in_bike_lane": 7,
-        "near_mapped_bike_lane": 23,
+        "near_mapped_bike_lane": 24,
         "minors_involved": 21
       },
       {
         "ward": "Ward 8",
-        "crashes": 109,
+        "crashes": 113,
         "fatal": 0,
         "major_injury": 20,
-        "minor_injury": 64,
+        "minor_injury": 68,
         "helmet_used": 15,
-        "helmet_not_used": 94,
+        "helmet_not_used": 98,
         "in_bike_lane": 5,
         "near_mapped_bike_lane": 22,
         "minors_involved": 15
       },
       {
         "ward": "Ward 21",
-        "crashes": 103,
+        "crashes": 104,
         "fatal": 0,
         "major_injury": 15,
-        "minor_injury": 60,
+        "minor_injury": 61,
         "helmet_used": 15,
-        "helmet_not_used": 88,
+        "helmet_not_used": 89,
         "in_bike_lane": 2,
         "near_mapped_bike_lane": 29,
-        "minors_involved": 14
+        "minors_involved": 15
+      },
+      {
+        "ward": "Ward 29",
+        "crashes": 101,
+        "fatal": 0,
+        "major_injury": 9,
+        "minor_injury": 63,
+        "helmet_used": 14,
+        "helmet_not_used": 87,
+        "in_bike_lane": 1,
+        "near_mapped_bike_lane": 12,
+        "minors_involved": 26
       },
       {
         "ward": "Ward 38",
@@ -487,18 +499,6 @@
         "in_bike_lane": 0,
         "near_mapped_bike_lane": 4,
         "minors_involved": 35
-      },
-      {
-        "ward": "Ward 29",
-        "crashes": 98,
-        "fatal": 0,
-        "major_injury": 9,
-        "minor_injury": 62,
-        "helmet_used": 14,
-        "helmet_not_used": 84,
-        "in_bike_lane": 1,
-        "near_mapped_bike_lane": 12,
-        "minors_involved": 25
       },
       {
         "ward": "Ward 17",
@@ -537,6 +537,18 @@
         "minors_involved": 37
       },
       {
+        "ward": "Ward 22",
+        "crashes": 81,
+        "fatal": 0,
+        "major_injury": 8,
+        "minor_injury": 55,
+        "helmet_used": 7,
+        "helmet_not_used": 74,
+        "in_bike_lane": 8,
+        "near_mapped_bike_lane": 39,
+        "minors_involved": 18
+      },
+      {
         "ward": "Ward 19",
         "crashes": 81,
         "fatal": 0,
@@ -549,27 +561,15 @@
         "minors_involved": 28
       },
       {
-        "ward": "Ward 22",
-        "crashes": 80,
-        "fatal": 0,
-        "major_injury": 8,
-        "minor_injury": 54,
-        "helmet_used": 7,
-        "helmet_not_used": 73,
-        "in_bike_lane": 8,
-        "near_mapped_bike_lane": 39,
-        "minors_involved": 18
-      },
-      {
         "ward": "Ward 10",
-        "crashes": 76,
+        "crashes": 78,
         "fatal": 1,
         "major_injury": 15,
-        "minor_injury": 45,
+        "minor_injury": 46,
         "helmet_used": 12,
-        "helmet_not_used": 64,
+        "helmet_not_used": 66,
         "in_bike_lane": 4,
-        "near_mapped_bike_lane": 29,
+        "near_mapped_bike_lane": 30,
         "minors_involved": 19
       },
       {
@@ -4859,6 +4859,27 @@
           "geometry": {
             "type": "Point",
             "coordinates": [
+              -87.7456835361,
+              41.9136862918
+            ]
+          },
+          "properties": {
+            "ward": "Ward 36",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": false,
+            "in_bike_lane": false,
+            "near_mapped_bike_lane": false,
+            "helmet_used": false,
+            "age_band": "18-24",
+            "date": "2026-12-14"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
               -87.6473286173,
               41.8908717639
             ]
@@ -5083,6 +5104,27 @@
             "helmet_used": false,
             "age_band": "25-44",
             "date": "2022-10-03"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -87.6010472103,
+              41.7475629307
+            ]
+          },
+          "properties": {
+            "ward": "Ward 8",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": true,
+            "in_bike_lane": false,
+            "near_mapped_bike_lane": false,
+            "helmet_used": false,
+            "age_band": "45-64",
+            "date": "2026-12-15"
           }
         },
         {
@@ -6182,6 +6224,27 @@
           "geometry": {
             "type": "Point",
             "coordinates": [
+              -87.5402245962,
+              41.6462719672
+            ]
+          },
+          "properties": {
+            "ward": "Ward 10",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": true,
+            "in_bike_lane": false,
+            "near_mapped_bike_lane": false,
+            "helmet_used": false,
+            "age_band": "18-24",
+            "date": "2026-11-30"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
               -87.7043256086,
               42.0110149717
             ]
@@ -6280,6 +6343,27 @@
             "helmet_used": false,
             "age_band": "18-24",
             "date": "2026-04-29"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -87.7217552269,
+              41.9082120835
+            ]
+          },
+          "properties": {
+            "ward": "Ward 26",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": true,
+            "in_bike_lane": false,
+            "near_mapped_bike_lane": false,
+            "helmet_used": false,
+            "age_band": "45-64",
+            "date": "2026-12-10"
           }
         },
         {
@@ -7981,6 +8065,27 @@
             "helmet_used": false,
             "age_band": "18-24",
             "date": "2021-09-01"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -87.6343606727,
+              41.9046504825
+            ]
+          },
+          "properties": {
+            "ward": "Ward 2",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": false,
+            "in_bike_lane": false,
+            "near_mapped_bike_lane": true,
+            "helmet_used": true,
+            "age_band": "Unknown",
+            "date": "2026-12-17"
           }
         },
         {
@@ -10669,6 +10774,27 @@
             "helmet_used": false,
             "age_band": "25-44",
             "date": "2021-09-14"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -87.6466288251,
+              41.8470629677
+            ]
+          },
+          "properties": {
+            "ward": "Ward 11",
+            "fatal": false,
+            "major_injury": true,
+            "minor_injury": false,
+            "in_bike_lane": false,
+            "near_mapped_bike_lane": true,
+            "helmet_used": false,
+            "age_band": "13-17 (teen)",
+            "date": "2026-12-05"
           }
         },
         {
@@ -13616,6 +13742,27 @@
           "geometry": {
             "type": "Point",
             "coordinates": [
+              -87.6618034279,
+              41.9535938359
+            ]
+          },
+          "properties": {
+            "ward": "Ward 44",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": true,
+            "in_bike_lane": false,
+            "near_mapped_bike_lane": false,
+            "helmet_used": false,
+            "age_band": "25-44",
+            "date": "2026-12-18"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
               -87.6595504346,
               41.9700094777
             ]
@@ -16507,6 +16654,27 @@
             "helmet_used": true,
             "age_band": "45-64",
             "date": "2021-12-21"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -87.6326422661,
+              41.8746021351
+            ]
+          },
+          "properties": {
+            "ward": "Ward 34",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": true,
+            "in_bike_lane": true,
+            "near_mapped_bike_lane": true,
+            "helmet_used": true,
+            "age_band": "45-64",
+            "date": "2026-12-18"
           }
         },
         {
@@ -19601,6 +19769,27 @@
           "geometry": {
             "type": "Point",
             "coordinates": [
+              -87.642387005,
+              41.9290733351
+            ]
+          },
+          "properties": {
+            "ward": "Ward 43",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": false,
+            "in_bike_lane": true,
+            "near_mapped_bike_lane": false,
+            "helmet_used": true,
+            "age_band": "Unknown",
+            "date": "2026-12-01"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
               -87.6765359977,
               41.9780038866
             ]
@@ -21050,6 +21239,27 @@
           "geometry": {
             "type": "Point",
             "coordinates": [
+              -87.6270310515,
+              41.8468322559
+            ]
+          },
+          "properties": {
+            "ward": "Ward 3",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": true,
+            "in_bike_lane": false,
+            "near_mapped_bike_lane": true,
+            "helmet_used": false,
+            "age_band": "25-44",
+            "date": "2026-12-01"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
               -87.6476545792,
               41.8965056469
             ]
@@ -21820,6 +22030,27 @@
             "helmet_used": false,
             "age_band": "25-44",
             "date": "2026-10-22"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -87.6086626791,
+              41.8096133905
+            ]
+          },
+          "properties": {
+            "ward": "Ward 4",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": true,
+            "in_bike_lane": false,
+            "near_mapped_bike_lane": false,
+            "helmet_used": false,
+            "age_band": "13-17 (teen)",
+            "date": "2026-12-05"
           }
         },
         {
@@ -23920,6 +24151,27 @@
             "helmet_used": false,
             "age_band": "Unknown",
             "date": "2026-01-29"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -87.6848637765,
+              41.8191961003
+            ]
+          },
+          "properties": {
+            "ward": "Ward 12",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": true,
+            "in_bike_lane": false,
+            "near_mapped_bike_lane": false,
+            "helmet_used": true,
+            "age_band": "18-24",
+            "date": "2026-12-18"
           }
         },
         {
@@ -26090,6 +26342,27 @@
           "geometry": {
             "type": "Point",
             "coordinates": [
+              -87.665737039,
+              41.9606554406
+            ]
+          },
+          "properties": {
+            "ward": "Ward 46",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": false,
+            "in_bike_lane": false,
+            "near_mapped_bike_lane": true,
+            "helmet_used": false,
+            "age_band": "Unknown",
+            "date": "2026-12-19"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
               -87.7353245241,
               41.9098788572
             ]
@@ -26783,6 +27056,27 @@
           "geometry": {
             "type": "Point",
             "coordinates": [
+              -87.575973258,
+              41.7578286407
+            ]
+          },
+          "properties": {
+            "ward": "Ward 8",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": true,
+            "in_bike_lane": false,
+            "near_mapped_bike_lane": false,
+            "helmet_used": false,
+            "age_band": "25-44",
+            "date": "2026-11-23"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
               -87.6723519319,
               42.0035849743
             ]
@@ -27175,6 +27469,27 @@
             "helmet_used": false,
             "age_band": "Unknown",
             "date": "2024-10-09"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -87.69755673,
+              41.9319859552
+            ]
+          },
+          "properties": {
+            "ward": "Ward 1",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": true,
+            "in_bike_lane": false,
+            "near_mapped_bike_lane": true,
+            "helmet_used": true,
+            "age_band": "25-44",
+            "date": "2026-12-06"
           }
         },
         {
@@ -31214,6 +31529,27 @@
           "geometry": {
             "type": "Point",
             "coordinates": [
+              -87.6603691343,
+              41.933594601
+            ]
+          },
+          "properties": {
+            "ward": "Ward 32",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": true,
+            "in_bike_lane": false,
+            "near_mapped_bike_lane": false,
+            "helmet_used": false,
+            "age_band": "13-17 (teen)",
+            "date": "2026-12-10"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
               -87.67355274,
               41.9577722868
             ]
@@ -32320,6 +32656,27 @@
             "helmet_used": false,
             "age_band": "25-44",
             "date": "2023-11-02"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -87.5992465437,
+              41.7949273559
+            ]
+          },
+          "properties": {
+            "ward": "Ward 5",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": true,
+            "in_bike_lane": false,
+            "near_mapped_bike_lane": false,
+            "helmet_used": false,
+            "age_band": "25-44",
+            "date": "2026-12-11"
           }
         },
         {
@@ -33475,6 +33832,27 @@
             "helmet_used": true,
             "age_band": "18-24",
             "date": "2022-08-05"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -87.6334852069,
+              41.8890621107
+            ]
+          },
+          "properties": {
+            "ward": "Ward 42",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": false,
+            "in_bike_lane": false,
+            "near_mapped_bike_lane": true,
+            "helmet_used": false,
+            "age_band": "Unknown",
+            "date": "2026-12-10"
           }
         },
         {
@@ -37262,6 +37640,27 @@
           "geometry": {
             "type": "Point",
             "coordinates": [
+              -87.6649457817,
+              41.8962200719
+            ]
+          },
+          "properties": {
+            "ward": "Ward 27",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": true,
+            "in_bike_lane": false,
+            "near_mapped_bike_lane": false,
+            "helmet_used": false,
+            "age_band": "25-44",
+            "date": "2026-12-02"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
               -87.6162219912,
               41.7365889052
             ]
@@ -37381,6 +37780,27 @@
             "helmet_used": true,
             "age_band": "18-24",
             "date": "2025-09-05"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -87.6749961335,
+              41.9734237994
+            ]
+          },
+          "properties": {
+            "ward": "Ward 40",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": true,
+            "in_bike_lane": false,
+            "near_mapped_bike_lane": false,
+            "helmet_used": false,
+            "age_band": "25-44",
+            "date": "2026-12-13"
           }
         },
         {
@@ -43835,6 +44255,27 @@
           "geometry": {
             "type": "Point",
             "coordinates": [
+              -87.6699036483,
+              41.8997774106
+            ]
+          },
+          "properties": {
+            "ward": "Ward 1",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": true,
+            "in_bike_lane": false,
+            "near_mapped_bike_lane": true,
+            "helmet_used": true,
+            "age_band": "25-44",
+            "date": "2026-12-10"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
               -87.6401053568,
               41.9423054194
             ]
@@ -45655,6 +46096,27 @@
             "helmet_used": false,
             "age_band": "25-44",
             "date": "2021-08-06"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -87.6343370803,
+              41.8892721552
+            ]
+          },
+          "properties": {
+            "ward": "Ward 42",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": false,
+            "in_bike_lane": true,
+            "near_mapped_bike_lane": true,
+            "helmet_used": true,
+            "age_band": "25-44",
+            "date": "2026-12-03"
           }
         },
         {
@@ -47503,6 +47965,27 @@
             "helmet_used": false,
             "age_band": "45-64",
             "date": "2024-06-26"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -87.6994756627,
+              41.9970857264
+            ]
+          },
+          "properties": {
+            "ward": "Ward 50",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": true,
+            "in_bike_lane": false,
+            "near_mapped_bike_lane": false,
+            "helmet_used": false,
+            "age_band": "45-64",
+            "date": "2026-12-08"
           }
         },
         {
@@ -50072,6 +50555,27 @@
           "geometry": {
             "type": "Point",
             "coordinates": [
+              -87.6785096448,
+              41.9540423168
+            ]
+          },
+          "properties": {
+            "ward": "Ward 47",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": false,
+            "in_bike_lane": false,
+            "near_mapped_bike_lane": true,
+            "helmet_used": false,
+            "age_band": "Unknown",
+            "date": "2026-12-01"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
               -87.7174670275,
               41.9283597855
             ]
@@ -50996,6 +51500,27 @@
           "geometry": {
             "type": "Point",
             "coordinates": [
+              -87.6972230925,
+              41.9133251502
+            ]
+          },
+          "properties": {
+            "ward": "Ward 26",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": true,
+            "in_bike_lane": true,
+            "near_mapped_bike_lane": true,
+            "helmet_used": true,
+            "age_band": "25-44",
+            "date": "2026-11-29"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
               -87.6782052374,
               41.9412898868
             ]
@@ -51094,6 +51619,27 @@
             "helmet_used": false,
             "age_band": "45-64",
             "date": "2026-07-11"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -87.7029475419,
+              41.7771007881
+            ]
+          },
+          "properties": {
+            "ward": "Ward 15",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": true,
+            "in_bike_lane": false,
+            "near_mapped_bike_lane": false,
+            "helmet_used": false,
+            "age_band": "45-64",
+            "date": "2026-12-05"
           }
         },
         {
@@ -54083,6 +54629,27 @@
           "geometry": {
             "type": "Point",
             "coordinates": [
+              -87.7128050888,
+              41.9448810738
+            ]
+          },
+          "properties": {
+            "ward": "Ward 35",
+            "fatal": false,
+            "major_injury": true,
+            "minor_injury": false,
+            "in_bike_lane": false,
+            "near_mapped_bike_lane": false,
+            "helmet_used": false,
+            "age_band": "25-44",
+            "date": "2026-12-04"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
               -87.6374711807,
               41.900540899
             ]
@@ -55042,6 +55609,27 @@
             "helmet_used": false,
             "age_band": "25-44",
             "date": "2025-05-22"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -87.6671603665,
+              41.8899960018
+            ]
+          },
+          "properties": {
+            "ward": "Ward 27",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": true,
+            "in_bike_lane": false,
+            "near_mapped_bike_lane": true,
+            "helmet_used": true,
+            "age_band": "25-44",
+            "date": "2026-12-03"
           }
         },
         {
@@ -58808,6 +59396,27 @@
           "geometry": {
             "type": "Point",
             "coordinates": [
+              -87.676987476,
+              41.8958031149
+            ]
+          },
+          "properties": {
+            "ward": "Ward 36",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": true,
+            "in_bike_lane": false,
+            "near_mapped_bike_lane": true,
+            "helmet_used": false,
+            "age_band": "25-44",
+            "date": "2026-12-15"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
               -87.7030233976,
               41.9262421042
             ]
@@ -59438,6 +60047,27 @@
           "geometry": {
             "type": "Point",
             "coordinates": [
+              -87.6921998627,
+              41.9757634605
+            ]
+          },
+          "properties": {
+            "ward": "Ward 40",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": true,
+            "in_bike_lane": false,
+            "near_mapped_bike_lane": true,
+            "helmet_used": true,
+            "age_band": "18-24",
+            "date": "2026-12-12"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
               -87.6469999206,
               41.8649598981
             ]
@@ -59620,6 +60250,27 @@
             "helmet_used": true,
             "age_band": "Unknown",
             "date": "2026-04-17"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -87.6774201597,
+              41.903723856
+            ]
+          },
+          "properties": {
+            "ward": "Ward 1",
+            "fatal": false,
+            "major_injury": true,
+            "minor_injury": false,
+            "in_bike_lane": false,
+            "near_mapped_bike_lane": true,
+            "helmet_used": true,
+            "age_band": "25-44",
+            "date": "2026-12-14"
           }
         },
         {
@@ -65318,6 +65969,27 @@
           "geometry": {
             "type": "Point",
             "coordinates": [
+              -87.7119428095,
+              41.9156341935
+            ]
+          },
+          "properties": {
+            "ward": "Ward 26",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": true,
+            "in_bike_lane": false,
+            "near_mapped_bike_lane": false,
+            "helmet_used": false,
+            "age_band": "25-44",
+            "date": "2026-12-08"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
               -87.6896794263,
               41.9960050155
             ]
@@ -67649,6 +68321,27 @@
           "geometry": {
             "type": "Point",
             "coordinates": [
+              -87.6352787348,
+              41.8782129552
+            ]
+          },
+          "properties": {
+            "ward": "Ward 34",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": false,
+            "in_bike_lane": true,
+            "near_mapped_bike_lane": true,
+            "helmet_used": false,
+            "age_band": "18-24",
+            "date": "2026-12-19"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
               -87.8072339753,
               42.0007268268
             ]
@@ -67747,6 +68440,27 @@
             "helmet_used": true,
             "age_band": "25-44",
             "date": "2023-09-12"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -87.6885712211,
+              41.9525459264
+            ]
+          },
+          "properties": {
+            "ward": "Ward 47",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": true,
+            "in_bike_lane": false,
+            "near_mapped_bike_lane": false,
+            "helmet_used": false,
+            "age_band": "45-64",
+            "date": "2026-12-06"
           }
         },
         {
@@ -67978,6 +68692,27 @@
             "helmet_used": false,
             "age_band": "13-17 (teen)",
             "date": "2021-09-07"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -87.547290795,
+              41.6554166506
+            ]
+          },
+          "properties": {
+            "ward": "Ward 10",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": false,
+            "in_bike_lane": false,
+            "near_mapped_bike_lane": true,
+            "helmet_used": false,
+            "age_band": "Unknown",
+            "date": "2026-11-30"
           }
         },
         {
@@ -69175,6 +69910,27 @@
             "helmet_used": false,
             "age_band": "Unknown",
             "date": "2025-02-24"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -87.7728789775,
+              41.8984968628
+            ]
+          },
+          "properties": {
+            "ward": "Ward 29",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": true,
+            "in_bike_lane": false,
+            "near_mapped_bike_lane": false,
+            "helmet_used": false,
+            "age_band": "25-44",
+            "date": "2026-12-19"
           }
         },
         {
@@ -73781,6 +74537,27 @@
           "geometry": {
             "type": "Point",
             "coordinates": [
+              -87.624250416,
+              41.8831785838
+            ]
+          },
+          "properties": {
+            "ward": "Ward 42",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": false,
+            "in_bike_lane": false,
+            "near_mapped_bike_lane": true,
+            "helmet_used": true,
+            "age_band": "Unknown",
+            "date": "2026-12-07"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
               -87.6185678944,
               41.8092421193
             ]
@@ -75440,6 +76217,27 @@
           "geometry": {
             "type": "Point",
             "coordinates": [
+              -87.7091048911,
+              41.8081639548
+            ]
+          },
+          "properties": {
+            "ward": "Ward 12",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": true,
+            "in_bike_lane": false,
+            "near_mapped_bike_lane": false,
+            "helmet_used": false,
+            "age_band": "18-24",
+            "date": "2026-12-15"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
               -87.6997331391,
               41.7930420278
             ]
@@ -76441,6 +77239,27 @@
             "helmet_used": false,
             "age_band": "Unknown",
             "date": "2024-06-17"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -87.6327734961,
+              41.8746009622
+            ]
+          },
+          "properties": {
+            "ward": "Ward 34",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": true,
+            "in_bike_lane": true,
+            "near_mapped_bike_lane": true,
+            "helmet_used": true,
+            "age_band": "25-44",
+            "date": "2026-12-14"
           }
         },
         {
@@ -78012,7 +78831,7 @@
             "major_injury": false,
             "minor_injury": false,
             "in_bike_lane": false,
-            "near_mapped_bike_lane": false,
+            "near_mapped_bike_lane": true,
             "helmet_used": false,
             "age_band": "18-24",
             "date": "2026-06-26"
@@ -79486,6 +80305,27 @@
             "helmet_used": false,
             "age_band": "Unknown",
             "date": "2024-11-07"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -87.7164148891,
+              41.9027305137
+            ]
+          },
+          "properties": {
+            "ward": "Ward 26",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": true,
+            "in_bike_lane": false,
+            "near_mapped_bike_lane": false,
+            "helmet_used": false,
+            "age_band": "18-24",
+            "date": "2026-12-05"
           }
         },
         {
@@ -84134,6 +84974,27 @@
           "geometry": {
             "type": "Point",
             "coordinates": [
+              -87.6923795536,
+              41.9028545054
+            ]
+          },
+          "properties": {
+            "ward": "Ward 26",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": true,
+            "in_bike_lane": true,
+            "near_mapped_bike_lane": true,
+            "helmet_used": false,
+            "age_band": "18-24",
+            "date": "2026-12-07"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
               -87.7105983968,
               41.872546127
             ]
@@ -86517,7 +87378,7 @@
             "major_injury": false,
             "minor_injury": true,
             "in_bike_lane": false,
-            "near_mapped_bike_lane": false,
+            "near_mapped_bike_lane": true,
             "helmet_used": false,
             "age_band": "25-44",
             "date": "2026-10-16"
@@ -86584,6 +87445,27 @@
             "helmet_used": true,
             "age_band": "0-12 (child)",
             "date": "2026-05-15"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -87.6280171803,
+              41.8832483797
+            ]
+          },
+          "properties": {
+            "ward": "Ward 34",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": true,
+            "in_bike_lane": false,
+            "near_mapped_bike_lane": true,
+            "helmet_used": false,
+            "age_band": "0-12 (child)",
+            "date": "2026-12-04"
           }
         },
         {
@@ -92156,6 +93038,27 @@
           "geometry": {
             "type": "Point",
             "coordinates": [
+              -87.7851421857,
+              41.9235724912
+            ]
+          },
+          "properties": {
+            "ward": "Ward 30",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": true,
+            "in_bike_lane": true,
+            "near_mapped_bike_lane": true,
+            "helmet_used": false,
+            "age_band": "18-24",
+            "date": "2026-12-18"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
               -87.6941592773,
               41.9613873233
             ]
@@ -92296,6 +93199,27 @@
             "helmet_used": true,
             "age_band": "25-44",
             "date": "2022-09-19"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -87.7093244138,
+              41.9922227605
+            ]
+          },
+          "properties": {
+            "ward": "Ward 50",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": false,
+            "in_bike_lane": false,
+            "near_mapped_bike_lane": true,
+            "helmet_used": false,
+            "age_band": "13-17 (teen)",
+            "date": "2026-11-26"
           }
         },
         {
@@ -92737,6 +93661,27 @@
             "helmet_used": false,
             "age_band": "Unknown",
             "date": "2025-08-24"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -87.6207998971,
+              41.8825693035
+            ]
+          },
+          "properties": {
+            "ward": "Ward 42",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": true,
+            "in_bike_lane": false,
+            "near_mapped_bike_lane": false,
+            "helmet_used": false,
+            "age_band": "25-44",
+            "date": "2026-12-13"
           }
         },
         {
@@ -96202,6 +97147,27 @@
             "helmet_used": false,
             "age_band": "18-24",
             "date": "2025-03-14"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -87.6779001087,
+              41.9214221431
+            ]
+          },
+          "properties": {
+            "ward": "Ward 32",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": true,
+            "in_bike_lane": false,
+            "near_mapped_bike_lane": true,
+            "helmet_used": true,
+            "age_band": "25-44",
+            "date": "2026-09-29"
           }
         },
         {
@@ -101396,6 +102362,27 @@
           "geometry": {
             "type": "Point",
             "coordinates": [
+              -87.6515181384,
+              41.8842270789
+            ]
+          },
+          "properties": {
+            "ward": "Ward 27",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": false,
+            "in_bike_lane": false,
+            "near_mapped_bike_lane": false,
+            "helmet_used": false,
+            "age_band": "Unknown",
+            "date": "2026-12-08"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
               -87.6283821732,
               41.8979820239
             ]
@@ -101914,6 +102901,27 @@
             "helmet_used": true,
             "age_band": "25-44",
             "date": "2025-12-19"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -87.6237535759,
+              41.8444539933
+            ]
+          },
+          "properties": {
+            "ward": "Ward 4",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": true,
+            "in_bike_lane": false,
+            "near_mapped_bike_lane": false,
+            "helmet_used": false,
+            "age_band": "Unknown",
+            "date": "2026-12-03"
           }
         },
         {
@@ -105365,6 +106373,27 @@
           "geometry": {
             "type": "Point",
             "coordinates": [
+              -87.6343767803,
+              41.8906709394
+            ]
+          },
+          "properties": {
+            "ward": "Ward 42",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": false,
+            "in_bike_lane": true,
+            "near_mapped_bike_lane": true,
+            "helmet_used": true,
+            "age_band": "Unknown",
+            "date": "2026-12-04"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
               -87.6829922029,
               41.7500549336
             ]
@@ -107360,6 +108389,27 @@
           "geometry": {
             "type": "Point",
             "coordinates": [
+              -87.7848787267,
+              41.9098592308
+            ]
+          },
+          "properties": {
+            "ward": "Ward 29",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": false,
+            "in_bike_lane": false,
+            "near_mapped_bike_lane": false,
+            "helmet_used": false,
+            "age_band": "13-17 (teen)",
+            "date": "2026-12-20"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
               -87.7534939043,
               41.8748203803
             ]
@@ -108074,6 +109124,27 @@
           "geometry": {
             "type": "Point",
             "coordinates": [
+              -87.707934555,
+              41.9453101069
+            ]
+          },
+          "properties": {
+            "ward": "Ward 33",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": false,
+            "in_bike_lane": false,
+            "near_mapped_bike_lane": true,
+            "helmet_used": false,
+            "age_band": "18-24",
+            "date": "2026-12-20"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
               -87.6775853272,
               41.9208294114
             ]
@@ -108256,6 +109327,27 @@
             "helmet_used": true,
             "age_band": "Unknown",
             "date": "2021-06-16"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -87.6773253771,
+              41.9108569547
+            ]
+          },
+          "properties": {
+            "ward": "Ward 32",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": true,
+            "in_bike_lane": true,
+            "near_mapped_bike_lane": true,
+            "helmet_used": false,
+            "age_band": "25-44",
+            "date": "2026-12-12"
           }
         },
         {
@@ -108613,6 +109705,27 @@
             "helmet_used": false,
             "age_band": "25-44",
             "date": "2021-11-05"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -87.6885341826,
+              41.9176669443
+            ]
+          },
+          "properties": {
+            "ward": "Ward 1",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": true,
+            "in_bike_lane": false,
+            "near_mapped_bike_lane": true,
+            "helmet_used": false,
+            "age_band": "13-17 (teen)",
+            "date": "2026-12-20"
           }
         },
         {
@@ -109775,6 +110888,27 @@
           "geometry": {
             "type": "Point",
             "coordinates": [
+              -87.6393952834,
+              41.8906843024
+            ]
+          },
+          "properties": {
+            "ward": "Ward 42",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": false,
+            "in_bike_lane": false,
+            "near_mapped_bike_lane": false,
+            "helmet_used": false,
+            "age_band": "Unknown",
+            "date": "2026-12-16"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
               -87.6779448625,
               41.9226628505
             ]
@@ -110398,6 +111532,27 @@
             "helmet_used": false,
             "age_band": "Unknown",
             "date": "2026-10-25"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -87.6677500847,
+              41.9075060459
+            ]
+          },
+          "properties": {
+            "ward": "Ward 1",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": true,
+            "in_bike_lane": false,
+            "near_mapped_bike_lane": false,
+            "helmet_used": false,
+            "age_band": "45-64",
+            "date": "2026-12-04"
           }
         },
         {
@@ -112694,6 +113849,27 @@
           "geometry": {
             "type": "Point",
             "coordinates": [
+              -87.6273756505,
+              41.871698689
+            ]
+          },
+          "properties": {
+            "ward": "Ward 4",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": false,
+            "in_bike_lane": false,
+            "near_mapped_bike_lane": false,
+            "helmet_used": true,
+            "age_band": "Unknown",
+            "date": "2026-12-02"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
               -87.7624351177,
               41.959731127
             ]
@@ -113170,6 +114346,27 @@
             "helmet_used": false,
             "age_band": "25-44",
             "date": "2025-08-12"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -87.6354185257,
+              41.8916792806
+            ]
+          },
+          "properties": {
+            "ward": "Ward 42",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": false,
+            "in_bike_lane": false,
+            "near_mapped_bike_lane": false,
+            "helmet_used": false,
+            "age_band": "Unknown",
+            "date": "2026-12-02"
           }
         },
         {
@@ -116411,6 +117608,27 @@
           "geometry": {
             "type": "Point",
             "coordinates": [
+              -87.7247926523,
+              41.8006398397
+            ]
+          },
+          "properties": {
+            "ward": "Ward 14",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": true,
+            "in_bike_lane": true,
+            "near_mapped_bike_lane": false,
+            "helmet_used": false,
+            "age_band": "18-24",
+            "date": "2026-12-08"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
               -87.6437763018,
               41.8698052221
             ]
@@ -118490,6 +119708,27 @@
           "geometry": {
             "type": "Point",
             "coordinates": [
+              -87.7659312962,
+              41.9240915369
+            ]
+          },
+          "properties": {
+            "ward": "Ward 31",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": false,
+            "in_bike_lane": false,
+            "near_mapped_bike_lane": true,
+            "helmet_used": false,
+            "age_band": "Unknown",
+            "date": "2026-12-02"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
               -87.6653247479,
               41.9168252668
             ]
@@ -119449,6 +120688,27 @@
             "helmet_used": false,
             "age_band": "Unknown",
             "date": "2025-06-24"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -87.6261604406,
+              41.8751452595
+            ]
+          },
+          "properties": {
+            "ward": "Ward 4",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": true,
+            "in_bike_lane": false,
+            "near_mapped_bike_lane": false,
+            "helmet_used": true,
+            "age_band": "25-44",
+            "date": "2026-12-09"
           }
         },
         {
@@ -124265,6 +125525,27 @@
           "geometry": {
             "type": "Point",
             "coordinates": [
+              -87.6323217145,
+              41.8864047215
+            ]
+          },
+          "properties": {
+            "ward": "Ward 42",
+            "fatal": false,
+            "major_injury": true,
+            "minor_injury": false,
+            "in_bike_lane": false,
+            "near_mapped_bike_lane": false,
+            "helmet_used": false,
+            "age_band": "25-44",
+            "date": "2026-12-03"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
               -87.635233576,
               41.8844994927
             ]
@@ -125350,6 +126631,27 @@
             "helmet_used": false,
             "age_band": "13-17 (teen)",
             "date": "2025-07-18"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -87.6954814291,
+              41.9216143622
+            ]
+          },
+          "properties": {
+            "ward": "Ward 1",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": false,
+            "in_bike_lane": false,
+            "near_mapped_bike_lane": true,
+            "helmet_used": false,
+            "age_band": "25-44",
+            "date": "2026-10-28"
           }
         },
         {
@@ -126554,6 +127856,27 @@
           "geometry": {
             "type": "Point",
             "coordinates": [
+              -87.6773026459,
+              41.9099069122
+            ]
+          },
+          "properties": {
+            "ward": "Ward 1",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": false,
+            "in_bike_lane": true,
+            "near_mapped_bike_lane": true,
+            "helmet_used": true,
+            "age_band": "25-44",
+            "date": "2026-12-16"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
               -87.6652512482,
               41.8178185942
             ]
@@ -126631,6 +127954,27 @@
             "helmet_used": false,
             "age_band": "45-64",
             "date": "2022-03-03"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -87.6742662161,
+              41.7874675281
+            ]
+          },
+          "properties": {
+            "ward": "Ward 15",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": true,
+            "in_bike_lane": false,
+            "near_mapped_bike_lane": true,
+            "helmet_used": false,
+            "age_band": "25-44",
+            "date": "2026-12-08"
           }
         },
         {
@@ -130579,6 +131923,27 @@
             "helmet_used": false,
             "age_band": "0-12 (child)",
             "date": "2021-08-08"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -87.6256838706,
+              41.7392330025
+            ]
+          },
+          "properties": {
+            "ward": "Ward 21",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": true,
+            "in_bike_lane": false,
+            "near_mapped_bike_lane": false,
+            "helmet_used": false,
+            "age_band": "13-17 (teen)",
+            "date": "2026-12-09"
           }
         },
         {
@@ -134618,6 +135983,27 @@
           "geometry": {
             "type": "Point",
             "coordinates": [
+              -87.6863143422,
+              41.7720423633
+            ]
+          },
+          "properties": {
+            "ward": "Ward 16",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": false,
+            "in_bike_lane": false,
+            "near_mapped_bike_lane": true,
+            "helmet_used": false,
+            "age_band": "Unknown",
+            "date": "2026-11-30"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
               -87.6570282381,
               41.9480561651
             ]
@@ -135577,6 +136963,27 @@
             "helmet_used": true,
             "age_band": "25-44",
             "date": "2025-09-17"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -87.7023832216,
+              41.9224919188
+            ]
+          },
+          "properties": {
+            "ward": "Ward 1",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": false,
+            "in_bike_lane": false,
+            "near_mapped_bike_lane": true,
+            "helmet_used": true,
+            "age_band": "45-64",
+            "date": "2026-12-05"
           }
         },
         {
@@ -143081,6 +144488,27 @@
           "geometry": {
             "type": "Point",
             "coordinates": [
+              -87.6255734774,
+              41.8625673282
+            ]
+          },
+          "properties": {
+            "ward": "Ward 3",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": false,
+            "in_bike_lane": false,
+            "near_mapped_bike_lane": true,
+            "helmet_used": true,
+            "age_band": "Unknown",
+            "date": "2026-11-29"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
               -87.7695120274,
               41.9532581695
             ]
@@ -145160,6 +146588,27 @@
           "geometry": {
             "type": "Point",
             "coordinates": [
+              -87.6684755155,
+              41.9379741111
+            ]
+          },
+          "properties": {
+            "ward": "Ward 32",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": true,
+            "in_bike_lane": false,
+            "near_mapped_bike_lane": false,
+            "helmet_used": false,
+            "age_band": "25-44",
+            "date": "2026-12-05"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
               -87.6704594973,
               41.9057525994
             ]
@@ -146588,6 +148037,27 @@
           "geometry": {
             "type": "Point",
             "coordinates": [
+              -87.6338415383,
+              41.8890578592
+            ]
+          },
+          "properties": {
+            "ward": "Ward 42",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": true,
+            "in_bike_lane": false,
+            "near_mapped_bike_lane": true,
+            "helmet_used": false,
+            "age_band": "18-24",
+            "date": "2026-12-08"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
               -87.6466171491,
               41.8600226202
             ]
@@ -147680,6 +149150,27 @@
           "geometry": {
             "type": "Point",
             "coordinates": [
+              -87.603074654,
+              41.7954298438
+            ]
+          },
+          "properties": {
+            "ward": "Ward 5",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": false,
+            "in_bike_lane": false,
+            "near_mapped_bike_lane": false,
+            "helmet_used": false,
+            "age_band": "Unknown",
+            "date": "2026-12-02"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
               -87.7113805243,
               41.8479698973
             ]
@@ -148534,6 +150025,27 @@
             "helmet_used": true,
             "age_band": "25-44",
             "date": "2025-07-17"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -87.5855692215,
+              41.7578154221
+            ]
+          },
+          "properties": {
+            "ward": "Ward 8",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": true,
+            "in_bike_lane": false,
+            "near_mapped_bike_lane": false,
+            "helmet_used": false,
+            "age_band": "18-24",
+            "date": "2026-12-11"
           }
         },
         {
@@ -152993,6 +154505,27 @@
           "geometry": {
             "type": "Point",
             "coordinates": [
+              -87.7195386595,
+              41.968444125
+            ]
+          },
+          "properties": {
+            "ward": "Ward 33",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": false,
+            "in_bike_lane": true,
+            "near_mapped_bike_lane": true,
+            "helmet_used": true,
+            "age_band": "45-64",
+            "date": "2026-11-30"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
               -87.7011697404,
               41.9253880182
             ]
@@ -155870,6 +157403,27 @@
           "geometry": {
             "type": "Point",
             "coordinates": [
+              -87.6259611484,
+              41.8667243541
+            ]
+          },
+          "properties": {
+            "ward": "Ward 34",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": false,
+            "in_bike_lane": false,
+            "near_mapped_bike_lane": true,
+            "helmet_used": true,
+            "age_band": "25-44",
+            "date": "2026-12-10"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
               -87.7036611053,
               41.7920117219
             ]
@@ -156598,6 +158152,27 @@
             "helmet_used": true,
             "age_band": "45-64",
             "date": "2022-05-24"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -87.7248065407,
+              41.9395354943
+            ]
+          },
+          "properties": {
+            "ward": "Ward 30",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": true,
+            "in_bike_lane": false,
+            "near_mapped_bike_lane": true,
+            "helmet_used": false,
+            "age_band": "45-64",
+            "date": "2026-12-04"
           }
         },
         {
@@ -158778,7 +160353,7 @@
             "major_injury": false,
             "minor_injury": true,
             "in_bike_lane": false,
-            "near_mapped_bike_lane": false,
+            "near_mapped_bike_lane": true,
             "helmet_used": true,
             "age_band": "25-44",
             "date": "2025-06-16"
@@ -160672,6 +162247,27 @@
             "helmet_used": true,
             "age_band": "65+",
             "date": "2024-05-30"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -87.617938241,
+              41.7225985342
+            ]
+          },
+          "properties": {
+            "ward": "Ward 6",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": true,
+            "in_bike_lane": false,
+            "near_mapped_bike_lane": false,
+            "helmet_used": false,
+            "age_band": "18-24",
+            "date": "2026-12-20"
           }
         },
         {
@@ -164018,6 +165614,27 @@
           "geometry": {
             "type": "Point",
             "coordinates": [
+              -87.6420020291,
+              41.9023145517
+            ]
+          },
+          "properties": {
+            "ward": "Ward 27",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": false,
+            "in_bike_lane": false,
+            "near_mapped_bike_lane": false,
+            "helmet_used": false,
+            "age_band": "Unknown",
+            "date": "2026-12-07"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
               -87.6521270709,
               41.8805173965
             ]
@@ -164851,6 +166468,27 @@
             "helmet_used": false,
             "age_band": "Unknown",
             "date": "2026-10-28"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -87.6792460546,
+              41.9116764278
+            ]
+          },
+          "properties": {
+            "ward": "Ward 32",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": false,
+            "in_bike_lane": false,
+            "near_mapped_bike_lane": true,
+            "helmet_used": true,
+            "age_band": "25-44",
+            "date": "2026-12-10"
           }
         },
         {
@@ -167189,6 +168827,27 @@
           "geometry": {
             "type": "Point",
             "coordinates": [
+              -87.605584027,
+              41.7657167263
+            ]
+          },
+          "properties": {
+            "ward": "Ward 5",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": true,
+            "in_bike_lane": false,
+            "near_mapped_bike_lane": true,
+            "helmet_used": false,
+            "age_band": "13-17 (teen)",
+            "date": "2026-12-08"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
               -87.7511500243,
               41.9607899166
             ]
@@ -167262,7 +168921,7 @@
             "major_injury": true,
             "minor_injury": false,
             "in_bike_lane": false,
-            "near_mapped_bike_lane": false,
+            "near_mapped_bike_lane": true,
             "helmet_used": true,
             "age_band": "18-24",
             "date": "2025-09-04"
@@ -173174,6 +174833,27 @@
           "geometry": {
             "type": "Point",
             "coordinates": [
+              -87.6351444867,
+              41.8810189331
+            ]
+          },
+          "properties": {
+            "ward": "Ward 42",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": true,
+            "in_bike_lane": false,
+            "near_mapped_bike_lane": false,
+            "helmet_used": true,
+            "age_band": "25-44",
+            "date": "2026-12-16"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
               -87.6315370857,
               41.9019056681
             ]
@@ -175757,6 +177437,27 @@
           "geometry": {
             "type": "Point",
             "coordinates": [
+              -87.6487890894,
+              41.8856991972
+            ]
+          },
+          "properties": {
+            "ward": "Ward 27",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": true,
+            "in_bike_lane": false,
+            "near_mapped_bike_lane": true,
+            "helmet_used": false,
+            "age_band": "25-44",
+            "date": "2026-12-11"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
               -87.6315297075,
               41.9262078575
             ]
@@ -176968,6 +178669,27 @@
             "helmet_used": true,
             "age_band": "Unknown",
             "date": "2025-11-05"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -87.6772993049,
+              41.9097880075
+            ]
+          },
+          "properties": {
+            "ward": "Ward 1",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": false,
+            "in_bike_lane": false,
+            "near_mapped_bike_lane": true,
+            "helmet_used": false,
+            "age_band": "25-44",
+            "date": "2026-12-11"
           }
         },
         {
@@ -179446,6 +181168,27 @@
             "helmet_used": false,
             "age_band": "25-44",
             "date": "2025-06-14"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -87.6567290467,
+              41.8632607034
+            ]
+          },
+          "properties": {
+            "ward": "Ward 28",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": false,
+            "in_bike_lane": false,
+            "near_mapped_bike_lane": true,
+            "helmet_used": true,
+            "age_band": "18-24",
+            "date": "2026-12-01"
           }
         },
         {
@@ -184934,6 +186677,27 @@
           "geometry": {
             "type": "Point",
             "coordinates": [
+              -87.711795361,
+              41.9316061124
+            ]
+          },
+          "properties": {
+            "ward": "Ward 35",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": true,
+            "in_bike_lane": false,
+            "near_mapped_bike_lane": true,
+            "helmet_used": false,
+            "age_band": "18-24",
+            "date": "2026-12-17"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
               -87.6345779564,
               41.9116189985
             ]
@@ -184969,6 +186733,27 @@
             "helmet_used": false,
             "age_band": "25-44",
             "date": "2025-11-16"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -87.7062469356,
+              41.7933659543
+            ]
+          },
+          "properties": {
+            "ward": "Ward 14",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": true,
+            "in_bike_lane": false,
+            "near_mapped_bike_lane": false,
+            "helmet_used": false,
+            "age_band": "25-44",
+            "date": "2026-12-04"
           }
         },
         {
@@ -186635,6 +188420,27 @@
           "geometry": {
             "type": "Point",
             "coordinates": [
+              -87.7100571845,
+              41.9339161249
+            ]
+          },
+          "properties": {
+            "ward": "Ward 35",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": true,
+            "in_bike_lane": false,
+            "near_mapped_bike_lane": false,
+            "helmet_used": false,
+            "age_band": "25-44",
+            "date": "2026-12-15"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
               -87.7240592905,
               41.8173162376
             ]
@@ -186908,6 +188714,27 @@
           "geometry": {
             "type": "Point",
             "coordinates": [
+              -87.6488620486,
+              41.9241714036
+            ]
+          },
+          "properties": {
+            "ward": "Ward 43",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": false,
+            "in_bike_lane": false,
+            "near_mapped_bike_lane": true,
+            "helmet_used": false,
+            "age_band": "Unknown",
+            "date": "2026-12-12"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
               -87.6661209959,
               41.9107619487
             ]
@@ -187090,6 +188917,27 @@
             "helmet_used": true,
             "age_band": "Unknown",
             "date": "2022-08-31"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -87.7244954651,
+              41.836789643
+            ]
+          },
+          "properties": {
+            "ward": "Ward 22",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": true,
+            "in_bike_lane": false,
+            "near_mapped_bike_lane": false,
+            "helmet_used": false,
+            "age_band": "25-44",
+            "date": "2026-12-03"
           }
         },
         {
@@ -195686,6 +197534,27 @@
           "geometry": {
             "type": "Point",
             "coordinates": [
+              -87.718713929,
+              41.8050649884
+            ]
+          },
+          "properties": {
+            "ward": "Ward 14",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": true,
+            "in_bike_lane": false,
+            "near_mapped_bike_lane": false,
+            "helmet_used": true,
+            "age_band": "45-64",
+            "date": "2026-12-02"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
               -87.5764066694,
               41.7642839116
             ]
@@ -197107,6 +198976,27 @@
             "helmet_used": false,
             "age_band": "13-17 (teen)",
             "date": "2026-10-10"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -87.6637839868,
+              41.9347186122
+            ]
+          },
+          "properties": {
+            "ward": "Ward 32",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": true,
+            "in_bike_lane": false,
+            "near_mapped_bike_lane": true,
+            "helmet_used": true,
+            "age_band": "25-44",
+            "date": "2026-12-12"
           }
         },
         {
@@ -201293,6 +203183,27 @@
           "geometry": {
             "type": "Point",
             "coordinates": [
+              -87.6824871517,
+              41.9998492718
+            ]
+          },
+          "properties": {
+            "ward": "Ward 50",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": true,
+            "in_bike_lane": false,
+            "near_mapped_bike_lane": false,
+            "helmet_used": false,
+            "age_band": "13-17 (teen)",
+            "date": "2026-12-01"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
               -87.7043679315,
               41.8143998534
             ]
@@ -201349,6 +203260,27 @@
             "helmet_used": true,
             "age_band": "Unknown",
             "date": "2022-07-13"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -87.6593215777,
+              41.9837455479
+            ]
+          },
+          "properties": {
+            "ward": "Ward 48",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": true,
+            "in_bike_lane": false,
+            "near_mapped_bike_lane": false,
+            "helmet_used": false,
+            "age_band": "65+",
+            "date": "2026-12-02"
           }
         },
         {
@@ -204002,6 +205934,27 @@
           "geometry": {
             "type": "Point",
             "coordinates": [
+              -87.6395725201,
+              41.9363667989
+            ]
+          },
+          "properties": {
+            "ward": "Ward 44",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": false,
+            "in_bike_lane": false,
+            "near_mapped_bike_lane": true,
+            "helmet_used": false,
+            "age_band": "Unknown",
+            "date": "2026-12-03"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
               -87.7674778291,
               41.9275176171
             ]
@@ -204226,6 +206179,27 @@
             "helmet_used": true,
             "age_band": "25-44",
             "date": "2024-10-19"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -87.6752080063,
+              41.96139512
+            ]
+          },
+          "properties": {
+            "ward": "Ward 47",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": false,
+            "in_bike_lane": false,
+            "near_mapped_bike_lane": true,
+            "helmet_used": false,
+            "age_band": "Unknown",
+            "date": "2026-12-11"
           }
         },
         {
@@ -208664,6 +210638,27 @@
           "geometry": {
             "type": "Point",
             "coordinates": [
+              -87.7745274038,
+              41.8806590703
+            ]
+          },
+          "properties": {
+            "ward": "Ward 29",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": false,
+            "in_bike_lane": false,
+            "near_mapped_bike_lane": false,
+            "helmet_used": false,
+            "age_band": "45-64",
+            "date": "2026-12-17"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
               -87.7461760946,
               41.917041992
             ]
@@ -210554,6 +212549,27 @@
           "geometry": {
             "type": "Point",
             "coordinates": [
+              -87.6659101587,
+              42.0193243807
+            ]
+          },
+          "properties": {
+            "ward": "Ward 49",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": false,
+            "in_bike_lane": false,
+            "near_mapped_bike_lane": false,
+            "helmet_used": true,
+            "age_band": "18-24",
+            "date": "2026-12-12"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
               -87.7174071457,
               41.9345531755
             ]
@@ -211492,6 +213508,27 @@
             "helmet_used": false,
             "age_band": "13-17 (teen)",
             "date": "2023-07-23"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -87.7130532087,
+              41.9539644692
+            ]
+          },
+          "properties": {
+            "ward": "Ward 33",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": true,
+            "in_bike_lane": false,
+            "near_mapped_bike_lane": false,
+            "helmet_used": false,
+            "age_band": "25-44",
+            "date": "2026-12-09"
           }
         },
         {
@@ -216182,6 +218219,27 @@
           "geometry": {
             "type": "Point",
             "coordinates": [
+              -87.6707137134,
+              41.8157155143
+            ]
+          },
+          "properties": {
+            "ward": "Ward 12",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": true,
+            "in_bike_lane": false,
+            "near_mapped_bike_lane": false,
+            "helmet_used": false,
+            "age_band": "25-44",
+            "date": "2026-12-04"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
               -87.6241895271,
               41.8808927846
             ]
@@ -217694,6 +219752,27 @@
           "geometry": {
             "type": "Point",
             "coordinates": [
+              -87.6325080097,
+              41.8845826561
+            ]
+          },
+          "properties": {
+            "ward": "Ward 42",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": true,
+            "in_bike_lane": false,
+            "near_mapped_bike_lane": true,
+            "helmet_used": true,
+            "age_band": "45-64",
+            "date": "2026-12-03"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
               -87.6777771069,
               41.925712008
             ]
@@ -218632,6 +220711,27 @@
             "helmet_used": false,
             "age_band": "Unknown",
             "date": "2026-04-07"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -87.6944814931,
+              41.7796448496
+            ]
+          },
+          "properties": {
+            "ward": "Ward 16",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": true,
+            "in_bike_lane": false,
+            "near_mapped_bike_lane": false,
+            "helmet_used": false,
+            "age_band": "13-17 (teen)",
+            "date": "2026-12-09"
           }
         },
         {
@@ -220109,6 +222209,27 @@
           "geometry": {
             "type": "Point",
             "coordinates": [
+              -87.646322101,
+              41.8466115003
+            ]
+          },
+          "properties": {
+            "ward": "Ward 11",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": true,
+            "in_bike_lane": false,
+            "near_mapped_bike_lane": true,
+            "helmet_used": true,
+            "age_band": "25-44",
+            "date": "2026-12-08"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
               -87.7157043652,
               41.8707919761
             ]
@@ -220459,6 +222580,27 @@
             "helmet_used": false,
             "age_band": "13-17 (teen)",
             "date": "2024-05-17"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -87.6340946188,
+              41.750716854
+            ]
+          },
+          "properties": {
+            "ward": "Ward 6",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": true,
+            "in_bike_lane": false,
+            "near_mapped_bike_lane": true,
+            "helmet_used": false,
+            "age_band": "45-64",
+            "date": "2026-12-18"
           }
         },
         {
@@ -220963,6 +223105,27 @@
             "helmet_used": false,
             "age_band": "65+",
             "date": "2023-09-07"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -87.683967261,
+              42.0051978088
+            ]
+          },
+          "properties": {
+            "ward": "Ward 40",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": true,
+            "in_bike_lane": false,
+            "near_mapped_bike_lane": true,
+            "helmet_used": false,
+            "age_band": "Unknown",
+            "date": "2026-12-15"
           }
         },
         {
@@ -226388,6 +228551,27 @@
           "geometry": {
             "type": "Point",
             "coordinates": [
+              -87.6789560313,
+              41.9688689552
+            ]
+          },
+          "properties": {
+            "ward": "Ward 47",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": false,
+            "in_bike_lane": false,
+            "near_mapped_bike_lane": true,
+            "helmet_used": true,
+            "age_band": "25-44",
+            "date": "2026-12-12"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
               -87.7132945456,
               41.7789280161
             ]
@@ -226969,6 +229153,27 @@
             "helmet_used": false,
             "age_band": "25-44",
             "date": "2022-08-12"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -87.5853675447,
+              41.7516108497
+            ]
+          },
+          "properties": {
+            "ward": "Ward 8",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": true,
+            "in_bike_lane": false,
+            "near_mapped_bike_lane": false,
+            "helmet_used": false,
+            "age_band": "25-44",
+            "date": "2026-12-17"
           }
         },
         {
@@ -228418,6 +230623,27 @@
             "helmet_used": false,
             "age_band": "25-44",
             "date": "2023-09-18"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -87.7285775597,
+              41.9827366273
+            ]
+          },
+          "properties": {
+            "ward": "Ward 39",
+            "fatal": false,
+            "major_injury": true,
+            "minor_injury": false,
+            "in_bike_lane": false,
+            "near_mapped_bike_lane": true,
+            "helmet_used": true,
+            "age_band": "25-44",
+            "date": "2026-12-19"
           }
         },
         {
@@ -229951,6 +232177,27 @@
             "helmet_used": false,
             "age_band": "Unknown",
             "date": "2022-06-15"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -87.6593918219,
+              41.8933526357
+            ]
+          },
+          "properties": {
+            "ward": "Ward 1",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": true,
+            "in_bike_lane": false,
+            "near_mapped_bike_lane": false,
+            "helmet_used": true,
+            "age_band": "25-44",
+            "date": "2026-12-02"
           }
         },
         {
@@ -232037,6 +234284,27 @@
           "geometry": {
             "type": "Point",
             "coordinates": [
+              -87.6989810053,
+              41.8842190208
+            ]
+          },
+          "properties": {
+            "ward": "Ward 27",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": false,
+            "in_bike_lane": false,
+            "near_mapped_bike_lane": true,
+            "helmet_used": false,
+            "age_band": "Unknown",
+            "date": "2026-11-24"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
               -87.6603356606,
               41.997315437
             ]
@@ -234109,6 +236377,27 @@
             "helmet_used": false,
             "age_band": "13-17 (teen)",
             "date": "2024-09-05"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -87.7564456608,
+              41.9361328854
+            ]
+          },
+          "properties": {
+            "ward": "Ward 31",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": true,
+            "in_bike_lane": false,
+            "near_mapped_bike_lane": true,
+            "helmet_used": false,
+            "age_band": "18-24",
+            "date": "2026-12-13"
           }
         },
         {
@@ -236923,6 +239212,27 @@
             "helmet_used": false,
             "age_band": "25-44",
             "date": "2026-05-22"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -87.6586039507,
+              41.885586253
+            ]
+          },
+          "properties": {
+            "ward": "Ward 27",
+            "fatal": false,
+            "major_injury": true,
+            "minor_injury": false,
+            "in_bike_lane": true,
+            "near_mapped_bike_lane": true,
+            "helmet_used": false,
+            "age_band": "45-64",
+            "date": "2026-12-09"
           }
         },
         {
@@ -241035,7 +243345,7 @@
             "major_injury": false,
             "minor_injury": false,
             "in_bike_lane": true,
-            "near_mapped_bike_lane": false,
+            "near_mapped_bike_lane": true,
             "helmet_used": true,
             "age_band": "45-64",
             "date": "2024-08-30"
@@ -242698,6 +245008,27 @@
             "helmet_used": true,
             "age_band": "25-44",
             "date": "2022-08-14"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -87.7353245241,
+              41.9098788572
+            ]
+          },
+          "properties": {
+            "ward": "Ward 36",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": true,
+            "in_bike_lane": false,
+            "near_mapped_bike_lane": false,
+            "helmet_used": false,
+            "age_band": "13-17 (teen)",
+            "date": "2026-11-30"
           }
         },
         {
@@ -246758,6 +249089,27 @@
           "geometry": {
             "type": "Point",
             "coordinates": [
+              -87.6783570571,
+              41.9615745631
+            ]
+          },
+          "properties": {
+            "ward": "Ward 47",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": true,
+            "in_bike_lane": true,
+            "near_mapped_bike_lane": true,
+            "helmet_used": true,
+            "age_band": "25-44",
+            "date": "2026-12-03"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
               -87.6242713083,
               41.8809385039
             ]
@@ -247423,6 +249775,27 @@
             "helmet_used": false,
             "age_band": "25-44",
             "date": "2026-06-06"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -87.7033057526,
+              41.8968584868
+            ]
+          },
+          "properties": {
+            "ward": "Ward 36",
+            "fatal": false,
+            "major_injury": true,
+            "minor_injury": false,
+            "in_bike_lane": false,
+            "near_mapped_bike_lane": false,
+            "helmet_used": true,
+            "age_band": "25-44",
+            "date": "2026-12-17"
           }
         },
         {
@@ -256943,6 +259316,27 @@
           "geometry": {
             "type": "Point",
             "coordinates": [
+              -87.7611326621,
+              41.9241535287
+            ]
+          },
+          "properties": {
+            "ward": "Ward 31",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": true,
+            "in_bike_lane": false,
+            "near_mapped_bike_lane": false,
+            "helmet_used": false,
+            "age_band": "45-64",
+            "date": "2026-12-20"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
               -87.6831298392,
               41.8521728746
             ]
@@ -258637,6 +261031,27 @@
             "helmet_used": false,
             "age_band": "45-64",
             "date": "2022-03-17"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -87.6340513282,
+              41.8964796913
+            ]
+          },
+          "properties": {
+            "ward": "Ward 42",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": false,
+            "in_bike_lane": false,
+            "near_mapped_bike_lane": true,
+            "helmet_used": false,
+            "age_band": "25-44",
+            "date": "2026-12-01"
           }
         },
         {
@@ -264755,6 +267170,27 @@
           "geometry": {
             "type": "Point",
             "coordinates": [
+              -87.65076876,
+              41.8933894012
+            ]
+          },
+          "properties": {
+            "ward": "Ward 27",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": false,
+            "in_bike_lane": false,
+            "near_mapped_bike_lane": true,
+            "helmet_used": false,
+            "age_band": "13-17 (teen)",
+            "date": "2026-12-03"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
               -87.6847727236,
               41.8156032045
             ]
@@ -266008,6 +268444,27 @@
             "helmet_used": false,
             "age_band": "25-44",
             "date": "2026-06-29"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -87.6507532556,
+              41.9267019523
+            ]
+          },
+          "properties": {
+            "ward": "Ward 43",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": false,
+            "in_bike_lane": false,
+            "near_mapped_bike_lane": true,
+            "helmet_used": true,
+            "age_band": "13-17 (teen)",
+            "date": "2026-12-01"
           }
         },
         {
@@ -268724,6 +271181,27 @@
           "geometry": {
             "type": "Point",
             "coordinates": [
+              -87.6567892461,
+              41.865662699
+            ]
+          },
+          "properties": {
+            "ward": "Ward 28",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": true,
+            "in_bike_lane": false,
+            "near_mapped_bike_lane": false,
+            "helmet_used": true,
+            "age_band": "45-64",
+            "date": "2026-12-10"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
               -87.6678114753,
               41.9806563244
             ]
@@ -269312,6 +271790,27 @@
           "geometry": {
             "type": "Point",
             "coordinates": [
+              -87.6480807796,
+              41.9037471381
+            ]
+          },
+          "properties": {
+            "ward": "Ward 27",
+            "fatal": false,
+            "major_injury": false,
+            "minor_injury": false,
+            "in_bike_lane": false,
+            "near_mapped_bike_lane": true,
+            "helmet_used": false,
+            "age_band": "Unknown",
+            "date": "2026-12-03"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
               -87.7867416299,
               41.9601080592
             ]
@@ -269396,360 +271895,360 @@
   },
   "ward_exposure": {
     "window": {
-      "start": "2026-06-01",
-      "end": "2026-10-31"
+      "start": "2026-07-01",
+      "end": "2026-11-30"
     },
-    "unmapped_trips": 175016,
+    "unmapped_trips": 155069,
     "measure_note": "NOT a true risk-per-rider rate, same caveat as DC: the numerator (crashes) includes ALL cyclists, the denominator (Divvy trips) only Divvy's fleet. Read as 'crash activity relative to Divvy activity', not 'risk per cyclist'.",
     "by_ward": [
       {
         "ward": "Ward 17",
-        "crashes_in_window": 16,
-        "divvy_trips_in_window": 694,
-        "divvy_ebike_trips_in_window": 491,
-        "crashes_per_1000_divvy_trips": 23.05
-      },
-      {
-        "ward": "Ward 21",
-        "crashes_in_window": 27,
-        "divvy_trips_in_window": 1270,
-        "divvy_ebike_trips_in_window": 835,
-        "crashes_per_1000_divvy_trips": 21.26
-      },
-      {
-        "ward": "Ward 41",
-        "crashes_in_window": 15,
-        "divvy_trips_in_window": 745,
-        "divvy_ebike_trips_in_window": 659,
-        "crashes_per_1000_divvy_trips": 20.13
-      },
-      {
-        "ward": "Ward 23",
-        "crashes_in_window": 21,
-        "divvy_trips_in_window": 1069,
-        "divvy_ebike_trips_in_window": 793,
-        "crashes_per_1000_divvy_trips": 19.64
+        "crashes_in_window": 17,
+        "divvy_trips_in_window": 679,
+        "divvy_ebike_trips_in_window": 478,
+        "crashes_per_1000_divvy_trips": 25.04
       },
       {
         "ward": "Ward 16",
-        "crashes_in_window": 22,
-        "divvy_trips_in_window": 1234,
-        "divvy_ebike_trips_in_window": 826,
-        "crashes_per_1000_divvy_trips": 17.83
-      },
-      {
-        "ward": "Ward 37",
-        "crashes_in_window": 31,
-        "divvy_trips_in_window": 2081,
-        "divvy_ebike_trips_in_window": 1533,
-        "crashes_per_1000_divvy_trips": 14.9
+        "crashes_in_window": 21,
+        "divvy_trips_in_window": 1186,
+        "divvy_ebike_trips_in_window": 830,
+        "crashes_per_1000_divvy_trips": 17.71
       },
       {
         "ward": "Ward 8",
-        "crashes_in_window": 25,
-        "divvy_trips_in_window": 1863,
-        "divvy_ebike_trips_in_window": 1435,
-        "crashes_per_1000_divvy_trips": 13.42
+        "crashes_in_window": 27,
+        "divvy_trips_in_window": 1735,
+        "divvy_ebike_trips_in_window": 1347,
+        "crashes_per_1000_divvy_trips": 15.56
+      },
+      {
+        "ward": "Ward 21",
+        "crashes_in_window": 18,
+        "divvy_trips_in_window": 1174,
+        "divvy_ebike_trips_in_window": 782,
+        "crashes_per_1000_divvy_trips": 15.33
+      },
+      {
+        "ward": "Ward 23",
+        "crashes_in_window": 15,
+        "divvy_trips_in_window": 991,
+        "divvy_ebike_trips_in_window": 734,
+        "crashes_per_1000_divvy_trips": 15.14
+      },
+      {
+        "ward": "Ward 41",
+        "crashes_in_window": 10,
+        "divvy_trips_in_window": 677,
+        "divvy_ebike_trips_in_window": 603,
+        "crashes_per_1000_divvy_trips": 14.77
+      },
+      {
+        "ward": "Ward 37",
+        "crashes_in_window": 28,
+        "divvy_trips_in_window": 1899,
+        "divvy_ebike_trips_in_window": 1450,
+        "crashes_per_1000_divvy_trips": 14.74
       },
       {
         "ward": "Ward 14",
-        "crashes_in_window": 26,
-        "divvy_trips_in_window": 2043,
-        "divvy_ebike_trips_in_window": 1475,
-        "crashes_per_1000_divvy_trips": 12.73
-      },
-      {
-        "ward": "Ward 6",
-        "crashes_in_window": 25,
-        "divvy_trips_in_window": 2047,
-        "divvy_ebike_trips_in_window": 1629,
-        "crashes_per_1000_divvy_trips": 12.21
-      },
-      {
-        "ward": "Ward 22",
-        "crashes_in_window": 12,
-        "divvy_trips_in_window": 1092,
-        "divvy_ebike_trips_in_window": 836,
-        "crashes_per_1000_divvy_trips": 10.99
+        "crashes_in_window": 27,
+        "divvy_trips_in_window": 1879,
+        "divvy_ebike_trips_in_window": 1389,
+        "crashes_per_1000_divvy_trips": 14.37
       },
       {
         "ward": "Ward 18",
-        "crashes_in_window": 8,
-        "divvy_trips_in_window": 750,
-        "divvy_ebike_trips_in_window": 501,
-        "crashes_per_1000_divvy_trips": 10.67
-      },
-      {
-        "ward": "Ward 15",
-        "crashes_in_window": 16,
-        "divvy_trips_in_window": 1633,
-        "divvy_ebike_trips_in_window": 1176,
-        "crashes_per_1000_divvy_trips": 9.8
-      },
-      {
-        "ward": "Ward 24",
-        "crashes_in_window": 27,
-        "divvy_trips_in_window": 2759,
-        "divvy_ebike_trips_in_window": 2149,
-        "crashes_per_1000_divvy_trips": 9.79
-      },
-      {
-        "ward": "Ward 19",
         "crashes_in_window": 9,
-        "divvy_trips_in_window": 927,
-        "divvy_ebike_trips_in_window": 649,
-        "crashes_per_1000_divvy_trips": 9.71
+        "divvy_trips_in_window": 658,
+        "divvy_ebike_trips_in_window": 418,
+        "crashes_per_1000_divvy_trips": 13.68
       },
       {
-        "ward": "Ward 13",
-        "crashes_in_window": 12,
-        "divvy_trips_in_window": 1252,
-        "divvy_ebike_trips_in_window": 972,
-        "crashes_per_1000_divvy_trips": 9.58
+        "ward": "Ward 22",
+        "crashes_in_window": 14,
+        "divvy_trips_in_window": 1049,
+        "divvy_ebike_trips_in_window": 820,
+        "crashes_per_1000_divvy_trips": 13.35
+      },
+      {
+        "ward": "Ward 6",
+        "crashes_in_window": 24,
+        "divvy_trips_in_window": 1923,
+        "divvy_ebike_trips_in_window": 1541,
+        "crashes_per_1000_divvy_trips": 12.48
       },
       {
         "ward": "Ward 29",
-        "crashes_in_window": 13,
-        "divvy_trips_in_window": 1430,
-        "divvy_ebike_trips_in_window": 994,
-        "crashes_per_1000_divvy_trips": 9.09
+        "crashes_in_window": 16,
+        "divvy_trips_in_window": 1301,
+        "divvy_ebike_trips_in_window": 946,
+        "crashes_per_1000_divvy_trips": 12.3
+      },
+      {
+        "ward": "Ward 24",
+        "crashes_in_window": 28,
+        "divvy_trips_in_window": 2759,
+        "divvy_ebike_trips_in_window": 2185,
+        "crashes_per_1000_divvy_trips": 10.15
+      },
+      {
+        "ward": "Ward 15",
+        "crashes_in_window": 15,
+        "divvy_trips_in_window": 1598,
+        "divvy_ebike_trips_in_window": 1142,
+        "crashes_per_1000_divvy_trips": 9.39
+      },
+      {
+        "ward": "Ward 13",
+        "crashes_in_window": 9,
+        "divvy_trips_in_window": 1083,
+        "divvy_ebike_trips_in_window": 839,
+        "crashes_per_1000_divvy_trips": 8.31
+      },
+      {
+        "ward": "Ward 19",
+        "crashes_in_window": 7,
+        "divvy_trips_in_window": 845,
+        "divvy_ebike_trips_in_window": 572,
+        "crashes_per_1000_divvy_trips": 8.28
       },
       {
         "ward": "Ward 10",
         "crashes_in_window": 13,
-        "divvy_trips_in_window": 1936,
-        "divvy_ebike_trips_in_window": 1312,
-        "crashes_per_1000_divvy_trips": 6.71
-      },
-      {
-        "ward": "Ward 38",
-        "crashes_in_window": 12,
-        "divvy_trips_in_window": 1825,
-        "divvy_ebike_trips_in_window": 1151,
-        "crashes_per_1000_divvy_trips": 6.58
-      },
-      {
-        "ward": "Ward 9",
-        "crashes_in_window": 9,
-        "divvy_trips_in_window": 1555,
-        "divvy_ebike_trips_in_window": 1004,
-        "crashes_per_1000_divvy_trips": 5.79
-      },
-      {
-        "ward": "Ward 7",
-        "crashes_in_window": 10,
-        "divvy_trips_in_window": 1880,
-        "divvy_ebike_trips_in_window": 1496,
-        "crashes_per_1000_divvy_trips": 5.32
-      },
-      {
-        "ward": "Ward 12",
-        "crashes_in_window": 23,
-        "divvy_trips_in_window": 4688,
-        "divvy_ebike_trips_in_window": 3172,
-        "crashes_per_1000_divvy_trips": 4.91
+        "divvy_trips_in_window": 1767,
+        "divvy_ebike_trips_in_window": 1197,
+        "crashes_per_1000_divvy_trips": 7.36
       },
       {
         "ward": "Ward 31",
-        "crashes_in_window": 22,
-        "divvy_trips_in_window": 4661,
-        "divvy_ebike_trips_in_window": 3630,
-        "crashes_per_1000_divvy_trips": 4.72
+        "crashes_in_window": 26,
+        "divvy_trips_in_window": 4290,
+        "divvy_ebike_trips_in_window": 3396,
+        "crashes_per_1000_divvy_trips": 6.06
       },
       {
-        "ward": "Ward 50",
-        "crashes_in_window": 27,
-        "divvy_trips_in_window": 5763,
-        "divvy_ebike_trips_in_window": 3945,
-        "crashes_per_1000_divvy_trips": 4.69
+        "ward": "Ward 38",
+        "crashes_in_window": 9,
+        "divvy_trips_in_window": 1664,
+        "divvy_ebike_trips_in_window": 1073,
+        "crashes_per_1000_divvy_trips": 5.41
+      },
+      {
+        "ward": "Ward 7",
+        "crashes_in_window": 9,
+        "divvy_trips_in_window": 1708,
+        "divvy_ebike_trips_in_window": 1387,
+        "crashes_per_1000_divvy_trips": 5.27
+      },
+      {
+        "ward": "Ward 9",
+        "crashes_in_window": 8,
+        "divvy_trips_in_window": 1549,
+        "divvy_ebike_trips_in_window": 995,
+        "crashes_per_1000_divvy_trips": 5.16
+      },
+      {
+        "ward": "Ward 12",
+        "crashes_in_window": 20,
+        "divvy_trips_in_window": 4480,
+        "divvy_ebike_trips_in_window": 3044,
+        "crashes_per_1000_divvy_trips": 4.46
       },
       {
         "ward": "Ward 30",
-        "crashes_in_window": 39,
-        "divvy_trips_in_window": 9878,
-        "divvy_ebike_trips_in_window": 7713,
-        "crashes_per_1000_divvy_trips": 3.95
+        "crashes_in_window": 40,
+        "divvy_trips_in_window": 9109,
+        "divvy_ebike_trips_in_window": 7196,
+        "crashes_per_1000_divvy_trips": 4.39
+      },
+      {
+        "ward": "Ward 50",
+        "crashes_in_window": 23,
+        "divvy_trips_in_window": 5504,
+        "divvy_ebike_trips_in_window": 3762,
+        "crashes_per_1000_divvy_trips": 4.18
       },
       {
         "ward": "Ward 20",
-        "crashes_in_window": 23,
-        "divvy_trips_in_window": 7322,
-        "divvy_ebike_trips_in_window": 5751,
-        "crashes_per_1000_divvy_trips": 3.14
+        "crashes_in_window": 24,
+        "divvy_trips_in_window": 7201,
+        "divvy_ebike_trips_in_window": 5794,
+        "crashes_per_1000_divvy_trips": 3.33
       },
       {
         "ward": "Ward 39",
-        "crashes_in_window": 20,
-        "divvy_trips_in_window": 8181,
-        "divvy_ebike_trips_in_window": 5514,
-        "crashes_per_1000_divvy_trips": 2.44
-      },
-      {
-        "ward": "Ward 45",
-        "crashes_in_window": 19,
-        "divvy_trips_in_window": 8128,
-        "divvy_ebike_trips_in_window": 5770,
-        "crashes_per_1000_divvy_trips": 2.34
+        "crashes_in_window": 22,
+        "divvy_trips_in_window": 7633,
+        "divvy_ebike_trips_in_window": 5248,
+        "crashes_per_1000_divvy_trips": 2.88
       },
       {
         "ward": "Ward 33",
         "crashes_in_window": 41,
-        "divvy_trips_in_window": 17819,
-        "divvy_ebike_trips_in_window": 12661,
-        "crashes_per_1000_divvy_trips": 2.3
+        "divvy_trips_in_window": 16301,
+        "divvy_ebike_trips_in_window": 11711,
+        "crashes_per_1000_divvy_trips": 2.52
       },
       {
         "ward": "Ward 26",
-        "crashes_in_window": 58,
-        "divvy_trips_in_window": 28847,
-        "divvy_ebike_trips_in_window": 21230,
-        "crashes_per_1000_divvy_trips": 2.01
+        "crashes_in_window": 59,
+        "divvy_trips_in_window": 26530,
+        "divvy_ebike_trips_in_window": 19757,
+        "crashes_per_1000_divvy_trips": 2.22
       },
       {
-        "ward": "Ward 11",
-        "crashes_in_window": 40,
-        "divvy_trips_in_window": 33892,
-        "divvy_ebike_trips_in_window": 25950,
-        "crashes_per_1000_divvy_trips": 1.18
+        "ward": "Ward 45",
+        "crashes_in_window": 15,
+        "divvy_trips_in_window": 7532,
+        "divvy_ebike_trips_in_window": 5361,
+        "crashes_per_1000_divvy_trips": 1.99
       },
       {
         "ward": "Ward 36",
-        "crashes_in_window": 40,
-        "divvy_trips_in_window": 34168,
-        "divvy_ebike_trips_in_window": 26025,
-        "crashes_per_1000_divvy_trips": 1.17
+        "crashes_in_window": 46,
+        "divvy_trips_in_window": 31480,
+        "divvy_ebike_trips_in_window": 24418,
+        "crashes_per_1000_divvy_trips": 1.46
       },
       {
         "ward": "Ward 40",
-        "crashes_in_window": 32,
-        "divvy_trips_in_window": 28596,
-        "divvy_ebike_trips_in_window": 21147,
-        "crashes_per_1000_divvy_trips": 1.12
-      },
-      {
-        "ward": "Ward 49",
-        "crashes_in_window": 32,
-        "divvy_trips_in_window": 30896,
-        "divvy_ebike_trips_in_window": 22086,
-        "crashes_per_1000_divvy_trips": 1.04
+        "crashes_in_window": 30,
+        "divvy_trips_in_window": 27482,
+        "divvy_ebike_trips_in_window": 20490,
+        "crashes_per_1000_divvy_trips": 1.09
       },
       {
         "ward": "Ward 25",
-        "crashes_in_window": 36,
-        "divvy_trips_in_window": 36387,
-        "divvy_ebike_trips_in_window": 27562,
+        "crashes_in_window": 37,
+        "divvy_trips_in_window": 34388,
+        "divvy_ebike_trips_in_window": 26445,
+        "crashes_per_1000_divvy_trips": 1.08
+      },
+      {
+        "ward": "Ward 11",
+        "crashes_in_window": 31,
+        "divvy_trips_in_window": 31151,
+        "divvy_ebike_trips_in_window": 24356,
+        "crashes_per_1000_divvy_trips": 1.0
+      },
+      {
+        "ward": "Ward 49",
+        "crashes_in_window": 29,
+        "divvy_trips_in_window": 29302,
+        "divvy_ebike_trips_in_window": 21408,
         "crashes_per_1000_divvy_trips": 0.99
       },
       {
-        "ward": "Ward 28",
-        "crashes_in_window": 65,
-        "divvy_trips_in_window": 67603,
-        "divvy_ebike_trips_in_window": 48102,
-        "crashes_per_1000_divvy_trips": 0.96
+        "ward": "Ward 35",
+        "crashes_in_window": 43,
+        "divvy_trips_in_window": 45624,
+        "divvy_ebike_trips_in_window": 36215,
+        "crashes_per_1000_divvy_trips": 0.94
       },
       {
-        "ward": "Ward 35",
-        "crashes_in_window": 41,
-        "divvy_trips_in_window": 49512,
-        "divvy_ebike_trips_in_window": 38566,
-        "crashes_per_1000_divvy_trips": 0.83
+        "ward": "Ward 28",
+        "crashes_in_window": 61,
+        "divvy_trips_in_window": 65441,
+        "divvy_ebike_trips_in_window": 47380,
+        "crashes_per_1000_divvy_trips": 0.93
       },
       {
         "ward": "Ward 48",
-        "crashes_in_window": 45,
-        "divvy_trips_in_window": 81178,
-        "divvy_ebike_trips_in_window": 60208,
-        "crashes_per_1000_divvy_trips": 0.55
+        "crashes_in_window": 38,
+        "divvy_trips_in_window": 75809,
+        "divvy_ebike_trips_in_window": 56962,
+        "crashes_per_1000_divvy_trips": 0.5
       },
       {
         "ward": "Ward 32",
-        "crashes_in_window": 96,
-        "divvy_trips_in_window": 195215,
-        "divvy_ebike_trips_in_window": 150825,
-        "crashes_per_1000_divvy_trips": 0.49
-      },
-      {
-        "ward": "Ward 47",
-        "crashes_in_window": 48,
-        "divvy_trips_in_window": 119794,
-        "divvy_ebike_trips_in_window": 89833,
-        "crashes_per_1000_divvy_trips": 0.4
+        "crashes_in_window": 83,
+        "divvy_trips_in_window": 180313,
+        "divvy_ebike_trips_in_window": 141012,
+        "crashes_per_1000_divvy_trips": 0.46
       },
       {
         "ward": "Ward 3",
-        "crashes_in_window": 28,
-        "divvy_trips_in_window": 72647,
-        "divvy_ebike_trips_in_window": 51463,
-        "crashes_per_1000_divvy_trips": 0.39
+        "crashes_in_window": 27,
+        "divvy_trips_in_window": 66821,
+        "divvy_ebike_trips_in_window": 48258,
+        "crashes_per_1000_divvy_trips": 0.4
+      },
+      {
+        "ward": "Ward 47",
+        "crashes_in_window": 42,
+        "divvy_trips_in_window": 112084,
+        "divvy_ebike_trips_in_window": 84963,
+        "crashes_per_1000_divvy_trips": 0.37
       },
       {
         "ward": "Ward 27",
-        "crashes_in_window": 112,
-        "divvy_trips_in_window": 333135,
-        "divvy_ebike_trips_in_window": 261760,
+        "crashes_in_window": 106,
+        "divvy_trips_in_window": 311361,
+        "divvy_ebike_trips_in_window": 247856,
         "crashes_per_1000_divvy_trips": 0.34
       },
       {
         "ward": "Ward 1",
-        "crashes_in_window": 62,
-        "divvy_trips_in_window": 185638,
-        "divvy_ebike_trips_in_window": 142055,
+        "crashes_in_window": 56,
+        "divvy_trips_in_window": 171217,
+        "divvy_ebike_trips_in_window": 133188,
         "crashes_per_1000_divvy_trips": 0.33
       },
       {
         "ward": "Ward 46",
         "crashes_in_window": 48,
-        "divvy_trips_in_window": 191238,
-        "divvy_ebike_trips_in_window": 132978,
-        "crashes_per_1000_divvy_trips": 0.25
+        "divvy_trips_in_window": 172652,
+        "divvy_ebike_trips_in_window": 121229,
+        "crashes_per_1000_divvy_trips": 0.28
       },
       {
         "ward": "Ward 34",
-        "crashes_in_window": 72,
-        "divvy_trips_in_window": 294705,
-        "divvy_ebike_trips_in_window": 214351,
-        "crashes_per_1000_divvy_trips": 0.24
+        "crashes_in_window": 65,
+        "divvy_trips_in_window": 279564,
+        "divvy_ebike_trips_in_window": 206802,
+        "crashes_per_1000_divvy_trips": 0.23
       },
       {
-        "ward": "Ward 44",
-        "crashes_in_window": 57,
-        "divvy_trips_in_window": 291236,
-        "divvy_ebike_trips_in_window": 213548,
+        "ward": "Ward 42",
+        "crashes_in_window": 132,
+        "divvy_trips_in_window": 651350,
+        "divvy_ebike_trips_in_window": 490063,
         "crashes_per_1000_divvy_trips": 0.2
       },
       {
         "ward": "Ward 4",
-        "crashes_in_window": 28,
-        "divvy_trips_in_window": 149025,
-        "divvy_ebike_trips_in_window": 107487,
+        "crashes_in_window": 26,
+        "divvy_trips_in_window": 134726,
+        "divvy_ebike_trips_in_window": 98375,
         "crashes_per_1000_divvy_trips": 0.19
       },
       {
-        "ward": "Ward 2",
-        "crashes_in_window": 52,
-        "divvy_trips_in_window": 295915,
-        "divvy_ebike_trips_in_window": 208422,
+        "ward": "Ward 44",
+        "crashes_in_window": 46,
+        "divvy_trips_in_window": 260233,
+        "divvy_ebike_trips_in_window": 192912,
         "crashes_per_1000_divvy_trips": 0.18
       },
       {
-        "ward": "Ward 42",
-        "crashes_in_window": 131,
-        "divvy_trips_in_window": 708890,
-        "divvy_ebike_trips_in_window": 524283,
-        "crashes_per_1000_divvy_trips": 0.18
+        "ward": "Ward 2",
+        "crashes_in_window": 42,
+        "divvy_trips_in_window": 268418,
+        "divvy_ebike_trips_in_window": 192836,
+        "crashes_per_1000_divvy_trips": 0.16
       },
       {
         "ward": "Ward 5",
-        "crashes_in_window": 20,
-        "divvy_trips_in_window": 111343,
-        "divvy_ebike_trips_in_window": 70705,
-        "crashes_per_1000_divvy_trips": 0.18
+        "crashes_in_window": 17,
+        "divvy_trips_in_window": 116381,
+        "divvy_ebike_trips_in_window": 75170,
+        "crashes_per_1000_divvy_trips": 0.15
       },
       {
         "ward": "Ward 43",
-        "crashes_in_window": 58,
-        "divvy_trips_in_window": 427658,
-        "divvy_ebike_trips_in_window": 314356,
+        "crashes_in_window": 53,
+        "divvy_trips_in_window": 387433,
+        "divvy_ebike_trips_in_window": 288057,
         "crashes_per_1000_divvy_trips": 0.14
       }
     ]
