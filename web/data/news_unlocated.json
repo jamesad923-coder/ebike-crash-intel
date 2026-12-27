@@ -2,6 +2,30 @@
   "note": "Reports where no confident city/state could be extracted from the article (no AP-style dateline found). Not placed on the map; not assigned invented coordinates.",
   "reports": [
     {
+      "device": "E-bike",
+      "throttle_ambiguous": false,
+      "outcome": "Fatality",
+      "age_band": "18-24",
+      "city": null,
+      "state": null,
+      "location_precision": null,
+      "located": false,
+      "domain": "local12.com",
+      "url": "https://local12.com/news/local/man-arrested-after-fatal-e-bike-collision-in-northern-kentucky",
+      "seendate": "20261227T184500Z",
+      "confidence_tier": "single_source",
+      "corroborating_domains": [
+        "local12.com"
+      ],
+      "sources": [
+        {
+          "domain": "local12.com",
+          "url": "https://local12.com/news/local/man-arrested-after-fatal-e-bike-collision-in-northern-kentucky",
+          "date": "20261227T184500Z"
+        }
+      ]
+    },
+    {
       "device": "E-scooter",
       "throttle_ambiguous": false,
       "outcome": "Injury",
