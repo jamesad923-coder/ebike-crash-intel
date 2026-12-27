@@ -1,4 +1,29 @@
 {
   "note": "Reports where no confident city/state could be extracted from the article (no AP-style dateline found). Not placed on the map; not assigned invented coordinates.",
-  "reports": []
+  "reports": [
+    {
+      "device": "E-scooter",
+      "throttle_ambiguous": false,
+      "outcome": "Injury",
+      "age_band": "0-12 (child)",
+      "city": null,
+      "state": null,
+      "location_precision": null,
+      "located": false,
+      "domain": "ktrh.iheart.com",
+      "url": "https://ktrh.iheart.com/featured/houston-texas-news/content/2026-12-26-child-hospitalized-after-vehicle-scooter-collision/",
+      "seendate": "20261227T033000Z",
+      "confidence_tier": "single_source",
+      "corroborating_domains": [
+        "ktrh.iheart.com"
+      ],
+      "sources": [
+        {
+          "domain": "ktrh.iheart.com",
+          "url": "https://ktrh.iheart.com/featured/houston-texas-news/content/2026-12-26-child-hospitalized-after-vehicle-scooter-collision/",
+          "date": "20261227T033000Z"
+        }
+      ]
+    }
+  ]
 }
