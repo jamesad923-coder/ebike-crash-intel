@@ -2,67 +2,67 @@
   "ward_summary": {
     "date_window": {
       "start": "2021-01-01",
-      "end": "2026-10-29",
+      "end": "2026-11-26",
       "years": 5
     },
     "measure_note": "Bicyclist-involved crash COUNTS by Boston City Council District, 2021-01-01 onward (~5 years, matching DC and Chicago window length as a consistency choice). Source: City of Boston Vision Zero Crash Records (data.boston.gov). NOT exposure-adjusted -- no per-district ridership data available. Boston's VZ data has no e-bike-specific flag. As of 2026 Boston's public crash file no longer includes ANY injury-severity field (no more 'Fatal injury' vs 'Non-fatal injury' vs 'No injury') -- the 'fatal' count here is instead an APPROXIMATE match against Boston's separate Vision Zero Fatality Records file, joined by nearest timestamp (within 6h) and location (within ~1km) since the two files share no common id; this recovers most but not all known bike fatalities, so 'fatal' is a lower bound, and the 'injury' count below is really just 'not matched as fatal', not a confirmed injury. District assigned via point-in-polygon against official City Council District boundaries -- no district field in the crash records directly. 'near_bike_lane' means within ~30m of an OSM-mapped cycleway (infrastructure context, not a cause).",
     "records_excluded_no_geo_or_district": 39,
-    "total_records": 4128,
+    "total_records": 4149,
     "by_ward": [
       {
         "ward": "District 8",
-        "crashes": 303,
+        "crashes": 308,
         "fatal": 1,
-        "injury": 302,
-        "near_bike_lane": 238
+        "injury": 307,
+        "near_bike_lane": 242
       },
       {
         "ward": "District 3",
-        "crashes": 265,
+        "crashes": 266,
         "fatal": 0,
-        "injury": 265,
+        "injury": 266,
         "near_bike_lane": 98
       },
       {
         "ward": "District 2",
-        "crashes": 211,
+        "crashes": 213,
         "fatal": 0,
-        "injury": 211,
-        "near_bike_lane": 130
+        "injury": 213,
+        "near_bike_lane": 131
       },
       {
         "ward": "District 9",
-        "crashes": 208,
+        "crashes": 211,
         "fatal": 0,
-        "injury": 208,
-        "near_bike_lane": 138
+        "injury": 211,
+        "near_bike_lane": 141
       },
       {
         "ward": "District 7",
-        "crashes": 185,
+        "crashes": 189,
         "fatal": 1,
-        "injury": 184,
-        "near_bike_lane": 82
+        "injury": 188,
+        "near_bike_lane": 85
       },
       {
         "ward": "District 1",
-        "crashes": 179,
+        "crashes": 182,
         "fatal": 0,
-        "injury": 179,
-        "near_bike_lane": 102
+        "injury": 182,
+        "near_bike_lane": 105
       },
       {
         "ward": "District 6",
-        "crashes": 164,
+        "crashes": 166,
         "fatal": 0,
-        "injury": 164,
-        "near_bike_lane": 77
+        "injury": 166,
+        "near_bike_lane": 78
       },
       {
         "ward": "District 4",
-        "crashes": 112,
+        "crashes": 113,
         "fatal": 0,
-        "injury": 112,
+        "injury": 113,
         "near_bike_lane": 47
       },
       {
@@ -1642,6 +1642,22 @@
             "fatal": false,
             "near_bike_lane": false,
             "date": "2026-07-01"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -71.05878427552115,
+              42.303346629151584
+            ]
+          },
+          "properties": {
+            "ward": "District 3",
+            "fatal": false,
+            "near_bike_lane": false,
+            "date": "2026-11-23"
           }
         },
         {
@@ -4401,22 +4417,6 @@
           "geometry": {
             "type": "Point",
             "coordinates": [
-              -71.07649348294177,
-              42.348469872145714
-            ]
-          },
-          "properties": {
-            "ward": "District 2",
-            "fatal": false,
-            "near_bike_lane": true,
-            "date": "2026-04-10"
-          }
-        },
-        {
-          "type": "Feature",
-          "geometry": {
-            "type": "Point",
-            "coordinates": [
               -71.0633735128278,
               42.300160394971606
             ]
@@ -6369,6 +6369,22 @@
           "geometry": {
             "type": "Point",
             "coordinates": [
+              -71.11098157756783,
+              42.33266409519389
+            ]
+          },
+          "properties": {
+            "ward": "District 8",
+            "fatal": false,
+            "near_bike_lane": false,
+            "date": "2026-11-14"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
               -71.08049319776167,
               42.341662158904306
             ]
@@ -6474,6 +6490,22 @@
             "fatal": false,
             "near_bike_lane": true,
             "date": "2024-09-05"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -71.06668392034376,
+              42.3289351615175
+            ]
+          },
+          "properties": {
+            "ward": "District 3",
+            "fatal": false,
+            "near_bike_lane": false,
+            "date": "2026-11-17"
           }
         },
         {
@@ -7313,6 +7345,22 @@
           "geometry": {
             "type": "Point",
             "coordinates": [
+              -71.17189538640943,
+              42.27800159707094
+            ]
+          },
+          "properties": {
+            "ward": "District 6",
+            "fatal": false,
+            "near_bike_lane": true,
+            "date": "2026-11-04"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
               -71.08758306908693,
               42.3264462678869
             ]
@@ -7690,6 +7738,22 @@
             "fatal": false,
             "near_bike_lane": true,
             "date": "2024-10-18"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -71.05998653947707,
+              42.35912469469763
+            ]
+          },
+          "properties": {
+            "ward": "District 1",
+            "fatal": false,
+            "near_bike_lane": true,
+            "date": "2026-11-11"
           }
         },
         {
@@ -11569,6 +11633,22 @@
           "geometry": {
             "type": "Point",
             "coordinates": [
+              -71.05217205738646,
+              42.35869247085619
+            ]
+          },
+          "properties": {
+            "ward": "District 1",
+            "fatal": false,
+            "near_bike_lane": true,
+            "date": "2026-11-26"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
               -71.11226145812286,
               42.32427610343108
             ]
@@ -12241,6 +12321,22 @@
           "geometry": {
             "type": "Point",
             "coordinates": [
+              -71.07067559168148,
+              42.35190898047992
+            ]
+          },
+          "properties": {
+            "ward": "District 2",
+            "fatal": false,
+            "near_bike_lane": true,
+            "date": "2026-11-22"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
               -71.088641463287,
               42.34915419274428
             ]
@@ -12538,6 +12634,22 @@
             "fatal": false,
             "near_bike_lane": true,
             "date": "2021-06-21"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -71.09610229186325,
+              42.331654949237354
+            ]
+          },
+          "properties": {
+            "ward": "District 8",
+            "fatal": false,
+            "near_bike_lane": true,
+            "date": "2026-11-19"
           }
         },
         {
@@ -12954,6 +13066,22 @@
             "fatal": false,
             "near_bike_lane": true,
             "date": "2021-08-26"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -71.12648120378395,
+              42.357967618448576
+            ]
+          },
+          "properties": {
+            "ward": "District 9",
+            "fatal": false,
+            "near_bike_lane": true,
+            "date": "2026-11-05"
           }
         },
         {
@@ -15009,22 +15137,6 @@
           "geometry": {
             "type": "Point",
             "coordinates": [
-              -71.06519925627074,
-              42.306409778888494
-            ]
-          },
-          "properties": {
-            "ward": "District 3",
-            "fatal": false,
-            "near_bike_lane": false,
-            "date": "2026-05-03"
-          }
-        },
-        {
-          "type": "Feature",
-          "geometry": {
-            "type": "Point",
-            "coordinates": [
               -71.12371933998844,
               42.36833400288524
             ]
@@ -15594,6 +15706,22 @@
             "fatal": false,
             "near_bike_lane": true,
             "date": "2022-11-05"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -71.09716515612523,
+              42.319494400224116
+            ]
+          },
+          "properties": {
+            "ward": "District 7",
+            "fatal": false,
+            "near_bike_lane": false,
+            "date": "2026-11-05"
           }
         },
         {
@@ -17569,6 +17697,22 @@
           "geometry": {
             "type": "Point",
             "coordinates": [
+              -71.06155217239322,
+              42.371330414249364
+            ]
+          },
+          "properties": {
+            "ward": "District 1",
+            "fatal": false,
+            "near_bike_lane": true,
+            "date": "2026-07-13"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
               -71.13226172268527,
               42.35377256854198
             ]
@@ -18337,6 +18481,22 @@
           "geometry": {
             "type": "Point",
             "coordinates": [
+              -71.0834022723505,
+              42.296097331732284
+            ]
+          },
+          "properties": {
+            "ward": "District 4",
+            "fatal": false,
+            "near_bike_lane": false,
+            "date": "2026-11-06"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
               -71.08832505044597,
               42.32236493512272
             ]
@@ -18673,6 +18833,22 @@
           "geometry": {
             "type": "Point",
             "coordinates": [
+              -71.12371933998844,
+              42.368334002885376
+            ]
+          },
+          "properties": {
+            "ward": "District 9",
+            "fatal": false,
+            "near_bike_lane": true,
+            "date": "2026-11-10"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
               -71.10613267340098,
               42.33826806953282
             ]
@@ -18906,6 +19082,22 @@
             "fatal": false,
             "near_bike_lane": true,
             "date": "2021-11-07"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -71.0894836662669,
+              42.350858072765966
+            ]
+          },
+          "properties": {
+            "ward": "District 8",
+            "fatal": false,
+            "near_bike_lane": true,
+            "date": "2026-11-10"
           }
         },
         {
@@ -20010,6 +20202,22 @@
             "fatal": false,
             "near_bike_lane": true,
             "date": "2022-08-12"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -71.13877948326729,
+              42.354627157196965
+            ]
+          },
+          "properties": {
+            "ward": "District 9",
+            "fatal": false,
+            "near_bike_lane": true,
+            "date": "2026-11-09"
           }
         },
         {
@@ -23153,6 +23361,22 @@
           "geometry": {
             "type": "Point",
             "coordinates": [
+              -71.08567208826958,
+              42.32131623588773
+            ]
+          },
+          "properties": {
+            "ward": "District 7",
+            "fatal": false,
+            "near_bike_lane": true,
+            "date": "2026-11-17"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
               -71.06623336651907,
               42.32718212978781
             ]
@@ -23489,6 +23713,22 @@
           "geometry": {
             "type": "Point",
             "coordinates": [
+              -71.08251021213488,
+              42.33382614967922
+            ]
+          },
+          "properties": {
+            "ward": "District 7",
+            "fatal": false,
+            "near_bike_lane": true,
+            "date": "2026-11-03"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
               -71.06564897369833,
               42.36122234805066
             ]
@@ -23569,6 +23809,22 @@
           "geometry": {
             "type": "Point",
             "coordinates": [
+              -71.09442637328799,
+              42.335712904779385
+            ]
+          },
+          "properties": {
+            "ward": "District 7",
+            "fatal": false,
+            "near_bike_lane": false,
+            "date": "2026-11-14"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
               -71.09439938726126,
               42.318217881056874
             ]
@@ -23594,6 +23850,22 @@
             "fatal": false,
             "near_bike_lane": false,
             "date": "2021-07-01"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -71.10592824427188,
+              42.315087475572454
+            ]
+          },
+          "properties": {
+            "ward": "District 6",
+            "fatal": false,
+            "near_bike_lane": false,
+            "date": "2026-11-23"
           }
         },
         {
@@ -24529,22 +24801,6 @@
           "geometry": {
             "type": "Point",
             "coordinates": [
-              -71.07766493085896,
-              42.32080139406701
-            ]
-          },
-          "properties": {
-            "ward": "District 7",
-            "fatal": false,
-            "near_bike_lane": false,
-            "date": "2026-06-22"
-          }
-        },
-        {
-          "type": "Feature",
-          "geometry": {
-            "type": "Point",
-            "coordinates": [
               -71.05132313056424,
               42.357891207343776
             ]
@@ -24762,6 +25018,22 @@
             "fatal": false,
             "near_bike_lane": false,
             "date": "2023-03-18"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -71.08781352590397,
+              42.334317784540275
+            ]
+          },
+          "properties": {
+            "ward": "District 7",
+            "fatal": false,
+            "near_bike_lane": true,
+            "date": "2026-11-12"
           }
         },
         {
@@ -25329,6 +25601,22 @@
           "geometry": {
             "type": "Point",
             "coordinates": [
+              -71.07490160295279,
+              42.34876703832757
+            ]
+          },
+          "properties": {
+            "ward": "District 2",
+            "fatal": false,
+            "near_bike_lane": false,
+            "date": "2026-11-12"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
               -71.1112581614438,
               42.32999305121988
             ]
@@ -25882,6 +26170,38 @@
             "fatal": false,
             "near_bike_lane": true,
             "date": "2026-08-13"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -71.06989238729528,
+              42.350164212664225
+            ]
+          },
+          "properties": {
+            "ward": "District 2",
+            "fatal": false,
+            "near_bike_lane": true,
+            "date": "2026-11-15"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -71.09162933343781,
+              42.3502825385427
+            ]
+          },
+          "properties": {
+            "ward": "District 8",
+            "fatal": false,
+            "near_bike_lane": true,
+            "date": "2026-11-03"
           }
         },
         {
@@ -26929,6 +27249,22 @@
           "geometry": {
             "type": "Point",
             "coordinates": [
+              -71.07382970589995,
+              42.352874559568754
+            ]
+          },
+          "properties": {
+            "ward": "District 8",
+            "fatal": false,
+            "near_bike_lane": true,
+            "date": "2026-11-02"
+          }
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
               -71.0894836662669,
               42.350858072765824
             ]
@@ -27137,59 +27473,59 @@
       },
       {
         "ward": "District 4",
-        "crashes_in_window": 5,
+        "crashes_in_window": 6,
         "bluebikes_trips_in_window": 8370,
         "bluebikes_ebike_trips_in_window": 5754,
-        "crashes_per_1000_bluebikes_trips": 0.6
+        "crashes_per_1000_bluebikes_trips": 0.72
       },
       {
         "ward": "District 6",
-        "crashes_in_window": 13,
+        "crashes_in_window": 15,
         "bluebikes_trips_in_window": 39949,
         "bluebikes_ebike_trips_in_window": 18172,
-        "crashes_per_1000_bluebikes_trips": 0.33
+        "crashes_per_1000_bluebikes_trips": 0.38
       },
       {
         "ward": "District 3",
-        "crashes_in_window": 22,
+        "crashes_in_window": 24,
         "bluebikes_trips_in_window": 69698,
         "bluebikes_ebike_trips_in_window": 30660,
-        "crashes_per_1000_bluebikes_trips": 0.32
+        "crashes_per_1000_bluebikes_trips": 0.34
       },
       {
         "ward": "District 9",
-        "crashes_in_window": 18,
+        "crashes_in_window": 21,
         "bluebikes_trips_in_window": 123492,
         "bluebikes_ebike_trips_in_window": 52084,
-        "crashes_per_1000_bluebikes_trips": 0.15
+        "crashes_per_1000_bluebikes_trips": 0.17
       },
       {
         "ward": "District 7",
-        "crashes_in_window": 11,
+        "crashes_in_window": 16,
         "bluebikes_trips_in_window": 109909,
         "bluebikes_ebike_trips_in_window": 41985,
-        "crashes_per_1000_bluebikes_trips": 0.1
+        "crashes_per_1000_bluebikes_trips": 0.15
       },
       {
         "ward": "District 2",
-        "crashes_in_window": 20,
+        "crashes_in_window": 23,
         "bluebikes_trips_in_window": 291255,
         "bluebikes_ebike_trips_in_window": 119354,
-        "crashes_per_1000_bluebikes_trips": 0.07
+        "crashes_per_1000_bluebikes_trips": 0.08
       },
       {
         "ward": "District 1",
-        "crashes_in_window": 10,
+        "crashes_in_window": 13,
         "bluebikes_trips_in_window": 190761,
         "bluebikes_ebike_trips_in_window": 76849,
-        "crashes_per_1000_bluebikes_trips": 0.05
+        "crashes_per_1000_bluebikes_trips": 0.07
       },
       {
         "ward": "District 8",
-        "crashes_in_window": 21,
+        "crashes_in_window": 26,
         "bluebikes_trips_in_window": 409271,
         "bluebikes_ebike_trips_in_window": 151754,
-        "crashes_per_1000_bluebikes_trips": 0.05
+        "crashes_per_1000_bluebikes_trips": 0.06
       }
     ]
   }
