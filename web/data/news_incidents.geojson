@@ -13,6 +13,37 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -93.2922715,
+          37.2081729
+        ]
+      },
+      "properties": {
+        "city": "Springfield",
+        "state": "MO",
+        "location_precision": "city_state_mention",
+        "device": "E-bike",
+        "outcome": "Injury",
+        "throttle_ambiguous": false,
+        "age_band": "18-24",
+        "confidence_tier": "single_source",
+        "corroborating_domains": [
+          "ky3.com"
+        ],
+        "sources": [
+          {
+            "domain": "ky3.com",
+            "url": "https://www.ky3.com/2026/12/29/e-bike-rider-injured-after-crash-north-springfield/",
+            "date": "20261229T021500Z"
+          }
+        ],
+        "date": "20261229T021500Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -119.702667,
           34.4221319
         ]
