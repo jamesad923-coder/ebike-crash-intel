@@ -13,6 +13,37 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -110.974847,
+          32.2228765
+        ]
+      },
+      "properties": {
+        "city": "Tucson",
+        "state": "AZ",
+        "location_precision": "city_state_mention",
+        "device": "E-bike",
+        "outcome": "Fatality",
+        "throttle_ambiguous": false,
+        "age_band": "13-17 (teen)",
+        "confidence_tier": "single_source",
+        "corroborating_domains": [
+          "kold.com"
+        ],
+        "sources": [
+          {
+            "domain": "kold.com",
+            "url": "https://www.kold.com/2026/12/29/17-year-old-boy-e-bike-hit-killed-near-river-la-canada/",
+            "date": "20261229T180000Z"
+          }
+        ],
+        "date": "20261229T180000Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -93.2922715,
           37.2081729
         ]
