@@ -5,6 +5,30 @@
       "device": "E-bike",
       "throttle_ambiguous": false,
       "outcome": "Fatality",
+      "age_band": "Unknown",
+      "city": null,
+      "state": null,
+      "location_precision": null,
+      "located": false,
+      "domain": "nbclosangeles.com",
+      "url": "https://www.nbclosangeles.com/news/local/suv-driver-arrested-santa-ana-e-bike-crash/3987087/",
+      "seendate": "20261229T203000Z",
+      "confidence_tier": "single_source",
+      "corroborating_domains": [
+        "nbclosangeles.com"
+      ],
+      "sources": [
+        {
+          "domain": "nbclosangeles.com",
+          "url": "https://www.nbclosangeles.com/news/local/suv-driver-arrested-santa-ana-e-bike-crash/3987087/",
+          "date": "20261229T203000Z"
+        }
+      ]
+    },
+    {
+      "device": "E-bike",
+      "throttle_ambiguous": false,
+      "outcome": "Fatality",
       "age_band": "18-24",
       "city": null,
       "state": null,
