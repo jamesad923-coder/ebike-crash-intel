@@ -13,6 +13,37 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -114.9815488,
+          36.0301388
+        ]
+      },
+      "properties": {
+        "city": "Henderson",
+        "state": "NV",
+        "location_precision": "city_state_mention",
+        "device": "E-bike",
+        "outcome": "Severe injury",
+        "throttle_ambiguous": true,
+        "age_band": "Unknown",
+        "confidence_tier": "single_source",
+        "corroborating_domains": [
+          "fox5vegas.com"
+        ],
+        "sources": [
+          {
+            "domain": "fox5vegas.com",
+            "url": "https://www.fox5vegas.com/2026/12/30/e-device-injuries-continue-keep-local-hospitals-busy/",
+            "date": "20261231T060000Z"
+          }
+        ],
+        "date": "20261231T060000Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -110.974847,
           32.2228765
         ]
