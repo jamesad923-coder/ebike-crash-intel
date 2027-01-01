@@ -24,7 +24,7 @@
         "device": "E-bike",
         "outcome": "Severe injury",
         "throttle_ambiguous": true,
-        "age_band": "0-12 (child)",
+        "age_band": "25-44",
         "confidence_tier": "single_source",
         "corroborating_domains": [
           "fox5vegas.com"

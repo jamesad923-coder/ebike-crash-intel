@@ -34,30 +34,6 @@
       "state": null,
       "location_precision": null,
       "located": false,
-      "domain": "miragenews.com",
-      "url": "https://www.miragenews.com/boy-critical-after-e-bike-collision-in-clyde-1800875/",
-      "seendate": "20261230T001500Z",
-      "confidence_tier": "single_source",
-      "corroborating_domains": [
-        "miragenews.com"
-      ],
-      "sources": [
-        {
-          "domain": "miragenews.com",
-          "url": "https://www.miragenews.com/boy-critical-after-e-bike-collision-in-clyde-1800875/",
-          "date": "20261230T001500Z"
-        }
-      ]
-    },
-    {
-      "device": "E-bike",
-      "throttle_ambiguous": false,
-      "outcome": "Fatality",
-      "age_band": "Unknown",
-      "city": null,
-      "state": null,
-      "location_precision": null,
-      "located": false,
       "domain": "nbclosangeles.com",
       "url": "https://www.nbclosangeles.com/news/local/suv-driver-arrested-santa-ana-e-bike-crash/3987087/",
       "seendate": "20261229T203000Z",
