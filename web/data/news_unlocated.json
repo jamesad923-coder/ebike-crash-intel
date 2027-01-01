@@ -5,6 +5,54 @@
       "device": "E-bike",
       "throttle_ambiguous": false,
       "outcome": "Fatality",
+      "age_band": "45-64",
+      "city": null,
+      "state": null,
+      "location_precision": null,
+      "located": false,
+      "domain": "noozhawk.com",
+      "url": "https://www.noozhawk.com/beloved-santa-barbara-barber-with-good-heart-remembered-after-fatal-e-bike-crash/",
+      "seendate": "20270101T004500Z",
+      "confidence_tier": "single_source",
+      "corroborating_domains": [
+        "noozhawk.com"
+      ],
+      "sources": [
+        {
+          "domain": "noozhawk.com",
+          "url": "https://www.noozhawk.com/beloved-santa-barbara-barber-with-good-heart-remembered-after-fatal-e-bike-crash/",
+          "date": "20270101T004500Z"
+        }
+      ]
+    },
+    {
+      "device": "E-bike",
+      "throttle_ambiguous": false,
+      "outcome": "Fatality",
+      "age_band": "Unknown",
+      "city": null,
+      "state": null,
+      "location_precision": null,
+      "located": false,
+      "domain": "miragenews.com",
+      "url": "https://www.miragenews.com/boy-critical-after-e-bike-collision-in-clyde-1800875/",
+      "seendate": "20261230T001500Z",
+      "confidence_tier": "single_source",
+      "corroborating_domains": [
+        "miragenews.com"
+      ],
+      "sources": [
+        {
+          "domain": "miragenews.com",
+          "url": "https://www.miragenews.com/boy-critical-after-e-bike-collision-in-clyde-1800875/",
+          "date": "20261230T001500Z"
+        }
+      ]
+    },
+    {
+      "device": "E-bike",
+      "throttle_ambiguous": false,
+      "outcome": "Fatality",
       "age_band": "Unknown",
       "city": null,
       "state": null,

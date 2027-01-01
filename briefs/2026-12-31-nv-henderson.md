@@ -14,7 +14,7 @@ automated news scanning and is **not independently verified**.*
 ## What was detected
 
 - Reported: **E-bike**, outcome coded
-  “Severe injury”, age band Unknown.
+  “Severe injury”, age band 0-12 (child).
 - Confidence: single news source — treat as unconfirmed.
 - The article text mentions a **throttle-capable vehicle** (e.g. Sur-Ron class) that may not legally be a Class 1–3 e-bike; federal data has no e-bike class field, so this is a keyword flag, not a classification.
 - Location precision: `city_state_mention` (automated
